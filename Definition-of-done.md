@@ -11,7 +11,7 @@ When is something done? Here below we can see a list of criterias of the definit
 * Does your model have no issues? (n-gons, lighting bugs etc.)
 * Is the scale of your model in scale with the rest of the scene?
 * The assets are correctly named, as listed in the [Asset Naming Conventions](https://github.com/Team-Swamp/IceBites/wiki/Asset-Naming-Conventions)
-* There is a prefab of it in the Unity project
+* There is a prefab of it in the Unity project on the `develop` branch
 
 # Code
 * The code meets the [convention](https://github.com/Team-Swamp/IceBites/wiki/Code-convention).
