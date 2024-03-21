@@ -273,6 +273,11 @@ internal int i_variableExample;
 protected int p_variableExample;
 ```
 
+**Internal & protected  variable** names always start with 'pi_' after which it is written in camelCasing.
+```cs
+protected internal int pi_variableExample;
+```
+
 **Temporary variables** inside of an function always need to be written out and are written in camelCasing.
 ```cs
 private void ExampleFunction()
