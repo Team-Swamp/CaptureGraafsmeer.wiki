@@ -18,4 +18,12 @@ examples:
 * `art/new-asset`
 * `feature/player-movement`
 * `hotfix/cannot-walk-trough-wall`
- 
+
+# Commit messages
+Every commit is in English. It is treated as a regular sentence. The message needs to start with a verd.
+
+Some examples:
+* `Removed comment line`
+* `Added game icon`
+* `Created class summary`
+* `Changes mesh for chefs hat & updated textures for penguin eyes`
