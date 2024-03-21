@@ -20,7 +20,7 @@ examples:
 * `hotfix/cannot-walk-trough-wall`
 
 # Commit messages
-Every commit is in English. It is treated as a regular sentence. The message needs to start with a verd.
+Every commit is in English. It is treated as a regular sentence. The message needs to start with a verb.
 
 Some examples:
 * `Removed comment line`
