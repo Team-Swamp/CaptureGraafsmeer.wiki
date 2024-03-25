@@ -6,6 +6,7 @@ List of big features:
 * Swiping
 * Camera controller
 * Photobook
+* Full documentation(#full-documentation)
 
 # Geo location
 > Writen by Bas
@@ -15,3 +16,10 @@ We aim to provide precise real-time user location within the game. This is achie
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
 
 / Image or gif here /
+
+# Full documentation
+Here a list of everything that is in this project.
+
+* Feature a
+* Feature b
+* Feature c
