@@ -6,7 +6,7 @@ List of big features:
 * Swiping
 * Camera controller
 * Photobook
-* Full documentation(#full-documentation)
+* [Full documentation](#full-documentation)
 
 # Geo location
 > Writen by Bas
