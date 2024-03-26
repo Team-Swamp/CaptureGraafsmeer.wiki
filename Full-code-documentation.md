@@ -1,17 +1,18 @@
 This is a wiki page with the full documentation of every piece of code. Any class can be found here.
+> Some feature were made during our mock exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
-* [Animation Controller](#animation-Controller)
-* Camera controller
-* [Enum extensions](#enum-extensions)
-* Geo location
-* [Menu's](#menu's)
-* Photo taking
-* [Object Interaction Ray](#object-Interaction-Ray)
-* Photobook
-* [Scene switcher](#scene-switcher)
-* Swiping
-* [Timer](#timer)
-* [Vector extensions](#vector-extensions)
+* [Animation Controller](#animation-Controller) - William
+* Camera controller - ?
+* [Enum extensions](#enum-extensions) - Bas
+* Geo location - Bas
+* [Menu's](#menu's) - William
+* Photo taking - ?
+* [Object Interaction Ray](#object-Interaction-Ray) - Martijn
+* Photobook - ?
+* [Scene switcher](#scene-switcher) - Bas
+* Swiping - Martijn
+* [Timer](#timer) - Bas
+* [Vector extensions](#vector-extensions) - Bas
 
 # Animation Controller
 
