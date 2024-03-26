@@ -1,5 +1,5 @@
 This is a wiki page with the full documentation of every piece of code. Any class can be found here.
-> Some feature were made during our mock exam [IceBites](https://github.com/Team-Swamp/IceBites).
+> Some feature were made during our practice exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
 * [Animation Controller](#animation-Controller) - William
 * Camera controller - ?
