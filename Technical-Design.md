@@ -2,7 +2,7 @@ We are making a geo location based route walker, with interactable object where 
 
 List of big features:
 * [Geo location](#geo-location)
-* Photo taking
+* [Photo taking](#photo-taking)
 * Swiping
 * Camera controller
 * Photobook
@@ -16,3 +16,6 @@ We aim to provide precise real-time user location within the game. This is achie
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
 
 / Image or gif here /
+
+# Photo taking
+This needs to be combined with the photo book.
