@@ -1,1 +1,3 @@
-WIP
+The idea is to have a mobile game while exploring Amsterdam East. You will do this in the digital world and in real life. You have a digital photo book with missing photos. These are the points of interest, such as the Ringdijk, Hoge Weg or the Linneaushof. These will also be found digitally via the indicated route followed by geo-location.
+
+When you are at a point of interest you can click on a small 3D model and take a photo of the important point. This photo will then be saved in a photo book. Once you have taken a photo of the important location, you can get more information about the area and/or the building in the photo album
