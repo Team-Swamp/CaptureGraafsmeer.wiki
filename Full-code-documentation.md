@@ -6,7 +6,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 * [Enum extensions](#enum-extensions) - Bas
 * Geo location - Bas
 * [Menu's](#menu's) - William
-* Photo taking - ?
+* [Photo taking](#photo-taking) - Bas
 * [Object Interaction Ray](#object-Interaction-Ray) - Martijn
 * Photobook - ?
 * [Scene switcher](#scene-switcher) - Bas
@@ -130,6 +130,29 @@ If u wish to take a closer look at the scripts:
 
 * [Settings Menu](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Menus/SettingsMenu.cs)
 * [Menu Switcher](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Menus/SwitchMenus.cs)
+
+# Photo taking
+A seamless photo taking system. This will be used for the interactable points of intress. These photo's will be used for the photo book.
+
+> Written by Bas
+
+## Usage
+| PhotoData methods | Return | Description |
+| ---------|----------|----------|
+| + `SaveTexture(Texture2D)` | `void` | Save the texture to a byte array |
+| + `LoadTexture()` | `Texture2D ` | Load the texture from the saved byte array |
+
+| PhotoTaker methods | Return | Description |
+| ---------|----------|----------|
+| + `StartCamera()` | `void` | Will start the assign camera to play and will apply it to the live camera image |
+| + `TakePhoto()` | `void` | Captures the current frame and applies it to the photo image |
+| - `FindCamera()` | `void` | Finds a avvilibe camera to make photos with, if there aren't any it will give an error |
+| - `CaptureFrame(WebCamTexture)` | `Texture2D ` | Returns a texture with this frame's camera texture |
+
+## Source
+* [PhotoTaker.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoCamera/PhotoTaker.cs)
+* [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs)
+* [CameraPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/CameraPermission.cs)
 
 # Object Interaction Ray
 The Object Interaction Ray is a versatile tool designed to enhance gameplay across various platforms, including PC, mobile, and tablet devices. With its universal functionality, players can seamlessly click and interact with in-game elements, ensuring a smooth and immersive gaming experience regardless of the device they're using. This intuitive feature adds depth and engagement to gameplay, allowing users to effortlessly navigate and engage with the virtual world at their fingertips.
