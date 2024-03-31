@@ -481,7 +481,6 @@ There needs to be line between the namespaces in use and the current namespace.
 ```cs
 using System;
 using System.Collections;
-using FrameWork.Extensions;
 using UnityEngine;
 using UnityEngine.Events;
 
