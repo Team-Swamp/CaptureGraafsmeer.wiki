@@ -2,15 +2,15 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 > Some feature were made during our practice exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
 * [Animation Controller](#animation-Controller) - William
-* Camera controller - ?
+* Camera controller - Martijn
 * [Enum extensions](#enum-extensions) - Bas
 * Geo location - Bas
 * [Menu's](#menu's) - William
 * [Photo taking](#photo-taking) - Bas
 * [Object Interaction Ray](#object-Interaction-Ray) - Martijn
 * Photobook - ?
+* Route highlighter - William
 * [Scene switcher](#scene-switcher) - Bas
-* Swiping - Martijn
 * [Timer](#timer) - Bas
 * [Vector extensions](#vector-extensions) - Bas
 
