@@ -412,7 +412,7 @@ if (canBeCallled)
     ExampleFunction();
 ```
 
-##### ternary operator
+##### Ternary operator
 I highly recommand ternary operators when dynamicly change 1 varible. Also a note, don't make them to big, no ternary operator in ternary operator.
 ```cs
 // bad example
