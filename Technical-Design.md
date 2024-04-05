@@ -15,7 +15,7 @@ We aim to provide precise real-time user location within the game. This is achie
 
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
 
-/ Image or gif here /
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" width="200"/>
 
 # Photo taking
 This needs to be combined with the photo book.
