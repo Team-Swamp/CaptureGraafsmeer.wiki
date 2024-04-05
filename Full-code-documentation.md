@@ -2,13 +2,13 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 > Some feature were made during our practice exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
 * [Animation Controller](#animation-Controller) - William
-* Camera controller - Martijn
+* Camera panel - Martijn
 * [Enum extensions](#enum-extensions) - Bas
-* Geo location - Bas
+* [Geo location](#geo-location) - Bas
 * [Menu's](#menu's) - William
 * [Photo taking](#photo-taking) - Bas
 * [Object Interaction Ray](#object-Interaction-Ray) - Martijn
-* Photobook - ?
+* Photobook - Bas
 * Route highlighter - William
 * [Scene switcher](#scene-switcher) - Bas
 * [Timer](#timer) - Bas
@@ -95,12 +95,36 @@ This is a static class that improve the usage of enum with custom attributes.
 3. [Vector2Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
 4. [Vector3Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
 
+# Geo location
+We aim to provide precise real-time user location within the game. This is achieved by retrieving latitude and longitude coordinates from Google Maps and converting them into meters. We utilize the formula: (`latitude and longitude` * `π` / `180`) * `Earth's radius` (6378137 meters), the 180 is the amount of degrees of a half circle. We convert the coordinates to meters because the scale of the area would be incorrect when using the raw coordinates due to the curvature of the Earth.
+
+This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
+>Write by Bas
+
+## Usage
+
+| GeoPositionText | Return | Description |
+| ---------|----------|----------|
+| `UpdateLocation(Vector2 ?)` | `void` | Updates the location of the gameobject via the coordinates |
+| `ConvertToMeters(double, double)` | `(double, double)` | Converts latitude & longitude to meters |
+
+| CoordinatesTransform | Return | Description |
+| ---------|----------|----------|
+| `SetText(float, float)` | `void` | Set the current position of the player in text |
+
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" width="200"/>
+
+## Source
+See here all the used classes fully:
+* [CoordinatesTransform.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/CoordinatesTransform.cs)
+* [LocationPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/LocationPermission.cs)
+* [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
+
 # Menu's
 
 The UI scripts I made serve 2 purposes. The settings script's purpose is loading, saving and creating the settings. The MenuSwitcher's purpose is switching from one menu to another without too much hassle.
 
 ## Usage
-
 ### Settings
 
 | Methods | Return | Description |
