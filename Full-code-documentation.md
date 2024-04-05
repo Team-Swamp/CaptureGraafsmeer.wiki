@@ -100,6 +100,7 @@ We aim to provide precise real-time user location within the game. This is achie
 
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
 >Write by Bas
+
 >Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#geo-location).
 
 ## Usage
