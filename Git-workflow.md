@@ -19,6 +19,8 @@ examples:
 * `feature/player-movement`
 * `hotfix/cannot-walk-trough-wall`
 
+For readme.md updates you need to name the branch like this: `readme/patch-X`; `X` is standing for the revision of the readme files.
+
 # Commit messages
 Every commit is in English. It is treated as a regular sentence. The message needs to start with a verb.
 
