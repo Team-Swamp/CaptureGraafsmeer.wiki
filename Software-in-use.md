@@ -14,7 +14,7 @@
 | Maya | The 3D software we use to make models | 1/3 artist of the team use it |
 | Photoshop | This used for art assets, story boards and tumbnaling |  |
 | Substance Painter | We use this to texture our models |  |
-| Miro | This is used for [style guide](https://www.youtube.com/watch?v=dQw4w9WgXcQ) |  |
+| Miro | This is used for [style of the map](https://miro.com/app/board/uXjVKXIqvWs=/) |  |
 
 | Developer software | Description | Notes |
 | ---------|----------|----------|
