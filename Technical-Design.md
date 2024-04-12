@@ -2,10 +2,9 @@ We are making a geo location based route walker, with interactable object where 
 
 List of big features:
 * [Geo location](#geo-location)
-* [Photo taking](#photo-taking)
+* [Photobook](#photobook)
 * Swiping
 * Camera controller
-* Photobook
 * [Full documentation](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Full-code-documentation)
 
 # Geo location
@@ -17,5 +16,8 @@ This methodology ensures an accurate navigation experience for users exploring A
 
 <img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" width="200"/>
 
-# Photo taking
-This needs to be combined with the photo book.
+# Photobook
+WIP
+> Writen by Bas
+
+In our game, the Photo Book feature aims to encapsulate the essence of players' adventures, providing a tangible journey through their in-game experiences. The Photo Book serves as a digital album, offering players a captivating visual narrative of their gameplay adventures, preserving memorable moments for posterity.
