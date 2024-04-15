@@ -207,6 +207,57 @@ The Object Interaction Ray is a versatile tool designed to enhance gameplay acro
 * [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Player/Input%20Parser/InputParser.cs)
 * [Interactable Object](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
 
+# Photobook
+To learn about Amsterdam-oost you have a photobook. I here there are missing photo's. When you have taken a photo you will see it in the book with infotmartion about so you can learn form it. You can flip throught the pages and see you collection. This will be saved between play session, even if you accedentally close the game.
+
+> Writen by Bas
+
+> Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#photobook).
+
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/30b1aa98-d304-4c75-9692-a4d0ed8196c3" alt="drawing" width="200"/>
+
+## Usage
+| PhotoTaker | Return | Description |
+| ---------|----------|----------|
+| + `StartCamera()` | `void` | Will start the assign camera to play and will apply it to the live camera image. |
+| + `TakePhoto()` | `void` | Captures the current frame and applies it to the photo image. |
+| + `SetCurrentPhotoInteractable(PhotoInteractable)` | `void` | Set the target interactable as the current. |
+| - `FindCamera()` | `void` | Finds an aviable camera to use, if nothing is found will throw error. |    
+| - `CaptureFrame(WebCamTexture)` | `Texture2D` | Captures the current frame and applies the pixels to a new `Texture2D`. |    
+
+| PhotoBook | Return | Description |
+| ---------|----------|----------|
+| + `OpenNextPage()` | `void` | Opens the next page with animation |
+| + `CloseCurrentPage()` | `void` | Close the current page with animation |
+| + `SetCurrentPageProperties()` | `void` | Finds the correct page and set its properties |
+| - `SetupPhotoBook()` | `void` | On enable it will setup the book correctly |
+| - `CheckButtonsUsability()` | `void` | Will show or not the next and back button when applicable |
+| - `ViewPages()` | `void` | Will show the current page, the others will not |
+
+| Page | Return | Description |
+| ---------|----------|----------|
+| + `SetProperties()` | `void` | Set the title, photo and info text of this page |
+| + `ForceClose()` | `void` | Closes this page, without questions |
+| + `ForceOpen()` | `void` | Opens this page, without questions |
+| + `AnimatePage(bool)` | `void` | Calls the animation fot the page, if it's open it will close, otherwise it will go form close to open |
+| - `AnimateScale(Vector3)` | `IEnumerator` | Will over time transform to the target `Vector3` with the animation curve |
+
+| PhotoInteractable | Return | Description |
+| ---------|----------|----------|
+| + `SetPhotoData()` | `void` | Set this PhotoInteractable as the current in the `PhotoTaker` |
+| + `GetInfo()` | `string` | Get the text to show in the page, if visited will show the text for it, otherwise the default text |
+| + `SaveTexture(Texture2D)` | `void` | Save the texture to a byte array |
+| + `GetTexture()` | `Texture2D` | Get the texture to show, if this is visited it will show the made photo, otherwise the default texture |
+| - `LoadTexture()` | `Texture2D` | Load the texture from the saved byte array |                                                       
+
+## Source
+* [PhotoTaker.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoTaker.cs)
+* [PhotoBook.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoBook.cs) - The photobook with all pages
+* [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and infotmation
+* [PhotoInteractable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/PhotoInteractable.cs) - The clickable object to make photo's of
+* [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs) - Data for the photos
+* [CameraPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/CameraPermission.cs) - Ask for camera permission
+
 # Scene switcher
 
 This is a simple class to make the switch and loading of scene simple.
@@ -223,7 +274,6 @@ This is a simple class to make the switch and loading of scene simple.
 | +`SetAndLoadSceneAsync()` | `void`        | Set the sceneToLoad property to a new scene, if the scene exists it will load it asynchronously. Otherwise it will give an error  |
 | + `SetSceneToLoad()`      | `bool`        | Set the sceneToLoad property to a new scene, if it's not in the build settings you will get an error                              |
 | - `SceneExists(string)`   | `bool`        | Looks at the build settings if the given scene is in it.                                                                          |
-|                           |               |                                                                                                                                   |
 
 ## Source
 
