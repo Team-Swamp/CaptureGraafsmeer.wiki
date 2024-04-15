@@ -8,7 +8,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 * [Menu's](#menu's) - William
 * [Photo taking](#photo-taking) - Bas
 * [Object Interaction Ray](#object-Interaction-Ray) - Martijn
-* Photobook - Bas
+* [Photobook](#photobook) - Bas
 * Route highlighter - William
 * [Scene switcher](#scene-switcher) - Bas
 * [Timer](#timer) - Bas
