@@ -217,14 +217,6 @@ To learn about Amsterdam-oost you have a photobook. I here there are missing pho
 <img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/30b1aa98-d304-4c75-9692-a4d0ed8196c3" alt="drawing" width="200"/>
 
 ## Usage
-| PhotoTaker | Return | Description |
-| ---------|----------|----------|
-| + `StartCamera()` | `void` | Will start the assign camera to play and will apply it to the live camera image. |
-| + `TakePhoto()` | `void` | Captures the current frame and applies it to the photo image. |
-| + `SetCurrentPhotoInteractable(PhotoInteractable)` | `void` | Set the target interactable as the current. |
-| - `FindCamera()` | `void` | Finds an aviable camera to use, if nothing is found will throw error. |    
-| - `CaptureFrame(WebCamTexture)` | `Texture2D` | Captures the current frame and applies the pixels to a new `Texture2D`. |    
-
 | PhotoBook | Return | Description |
 | ---------|----------|----------|
 | + `OpenNextPage()` | `void` | Opens the next page with animation |
@@ -250,13 +242,103 @@ To learn about Amsterdam-oost you have a photobook. I here there are missing pho
 | + `GetTexture()` | `Texture2D` | Get the texture to show, if this is visited it will show the made photo, otherwise the default texture |
 | - `LoadTexture()` | `Texture2D` | Load the texture from the saved byte array |                                                       
 
+### UML
+
+```mermaid
+---
+title: Photobook system
+---
+classDiagram
+    class PhotoInteractable{
+        - const string NO_TEXTURE_TO_SAVE
+        - const string NO_TEXTURE_TO_LOAD
+        - const string SAVED_TEXTURE
+        - PhotoTaker parent
+        - PhotoData data
+        - byte[] _textureBytes
+        + bool IsVisited() get/set
+        + Page ParentPage() get/set
+        + SetPhotoData()
+        + GetInfo() string
+        + SaveTexture(Texture2D) bool
+        + GetTexture() Texture2D
+        - LoadTexture() Texture2D
+    }
+    class PhotoTaker{
+        - const string NO_CAMERA_ERROR
+        - const string NO_PHOTO_INTERACTABLE_ERROR
+        - const string CAMERA_NOT_ACTIVE_ERROR
+        - const string UNABLE_TO_SAVE_PHOTO_ERROR
+        - RawImage liveCamera
+        - RawImage lastPhoto
+        - Texture2D defaultTex
+        - WebCamTexture _webcamTexture
+        - Texture2D _currentPhoto
+        - PhotoInteractable _currentInteractable
+        + PhotoData Data() get/set
+        + Texture2D DefaultTex() get
+        + PhotoInteractable CurrentPhotoInteractable() get
+        - UnityEvent onOpenCamera
+        - UnityEvent onPhotoTaken
+        - Awake()
+        - OnDisable()
+        + StartCamera()
+        + TakePhoto()
+        + SetCurrentPhotoInteractable(PhotoInteractable)
+        + FindCamera()
+        - CaptureFrame(WebCamTexture) Texture2D
+    }
+    class CameraPermission{
+        - const string CAMERA_PERMISSION
+        # OnEnable()
+    }
+    class PhotoBook{
+        - Page[] pages
+        - GameObject nextButton
+        - GameObject previousButton
+        - PhotoTaker photoTaker
+        - int _currentPage
+        - Awake()
+        - OnEnable()
+        + OpenNextPage()
+        + CloseCurrentPage()
+        + SetCurrentPageProperties()
+        - SetupPhotoBook()
+        - CheckButtonsUsability()
+        - ViewPages()
+    }
+    class Page{
+        - readonly Vector3 _closed
+        - RawImage photo
+        - TMP_Text title
+        - TMP_Text info
+        - PhotoInteractable interactable
+        - PhotoData data
+        - float animationDuration
+        - AnimationCurve animationCurve
+        - RectTransform _rect
+        + PhotoInteractable GetPhotoInteractable() get
+        - Awake()
+        + SetProperties()
+        + ForceClose()
+        + ForceOpen()
+        + AnimatePage(bool)
+        - AnimateScale(Vector3) IEnumerator
+    }
+
+    CameraPermission <|-- PhotoTaker : inheritance
+    PhotoBook --> Page : 1, *
+    PhotoInteractable --> Page : 1, 1
+    PhotoTaker --> PhotoInteractable : 1, *
+```
+
 ## Source
-* [PhotoTaker.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoTaker.cs)
+Also take a look at [photo taking](#photo-taking), here you can see how photo's are made.
+
 * [PhotoBook.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoBook.cs) - The photobook with all pages
 * [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and infotmation
 * [PhotoInteractable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/PhotoInteractable.cs) - The clickable object to make photo's of
 * [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs) - Data for the photos
-* [CameraPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/CameraPermission.cs) - Ask for camera permission
 
 # Scene switcher
 
