@@ -16,7 +16,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 
 # Animation Controller
 
-The animation controller is a simple script that controls the animations of either the player or the NPC. This works by creating triggers that will decide wether an animation gets played.
+The animation controller is a simple script that controls the animations of either the player or the NPC. This works by creating triggers that will decide whether an animation gets played.
 
 >Written by William
 
@@ -172,7 +172,7 @@ A seamless photo taking system. This will be used for the interactable points of
 | ---------|----------|----------|
 | + `StartCamera()` | `void` | Will start the assign camera to play and will apply it to the live camera image |
 | + `TakePhoto()` | `void` | Captures the current frame and applies it to the photo image |
-| - `FindCamera()` | `void` | Finds a avvilibe camera to make photos with, if there aren't any it will give an error |
+| - `FindCamera()` | `void` | Finds a available camera to make photos with, if there aren't any it will give an error |
 | - `CaptureFrame(WebCamTexture)` | `Texture2D ` | Returns a texture with this frame's camera texture |
 
 ## Source
@@ -208,9 +208,9 @@ The Object Interaction Ray is a versatile tool designed to enhance gameplay acro
 * [Interactable Object](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
 
 # Photobook
-To learn about Amsterdam-oost you have a photobook. I here there are missing photo's. When you have taken a photo you will see it in the book with infotmartion about so you can learn form it. You can flip throught the pages and see you collection. This will be saved between play session, even if you accedentally close the game.
+To learn about Amsterdam-Oost you have a photobook. In here there are missing photo's. When you have taken a photo you will see it in the book with information about so you can learn form it. You can flip through the pages and see you collection. This will be saved between play session, even if you accidentally close the game.
 
-> Writen by Bas
+> Written by Bas
 
 > Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#photobook).
 
@@ -231,7 +231,7 @@ To learn about Amsterdam-oost you have a photobook. I here there are missing pho
 | + `SetProperties()` | `void` | Set the title, photo and info text of this page |
 | + `ForceClose()` | `void` | Closes this page, without questions |
 | + `ForceOpen()` | `void` | Opens this page, without questions |
-| + `AnimatePage(bool)` | `void` | Calls the animation fot the page, if it's open it will close, otherwise it will go form close to open |
+| + `AnimatePage(bool)` | `void` | Calls the animation for the page, if it's open it will close, otherwise it will go form close to open |
 | - `AnimateScale(Vector3)` | `IEnumerator` | Will over time transform to the target `Vector3` with the animation curve |
 
 | PhotoInteractable | Return | Description |
@@ -333,10 +333,10 @@ classDiagram
 ```
 
 ## Source
-Also take a look at [photo taking](#photo-taking), here you can see how photo's are made.
+Also take a look at [photo taking](#photo-taking), here you can see how photos are made.
 
 * [PhotoBook.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoBook.cs) - The photobook with all pages
-* [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and infotmation
+* [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and information
 * [PhotoInteractable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/PhotoInteractable.cs) - The clickable object to make photo's of
 * [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs) - Data for the photos
 
@@ -344,7 +344,7 @@ Also take a look at [photo taking](#photo-taking), here you can see how photo's 
 
 This is a simple class to make the switch and loading of scene simple.
 
->Writen by Bas
+>Written by Bas
 
 ## Usage
 
@@ -363,9 +363,9 @@ You want to see how it works [SceneSwitcher.cs](https://github.com/Team-Swamp/Co
 
 # Timer
 
-A easy to use timer class. With multiple events that can be used. There is an editor script that inhance the usage of the timer class.
+A easy to use timer class. With multiple events that can be used. There is an editor script that enhances the usage of the timer class.
 
->Writen by Bas
+>Written by Bas
 
 ## Usage
 
@@ -373,8 +373,8 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 | ---------|----------|----------|
 | + `ResetTimer` | `void` | Reset the timer to startingTime and calls the onReset event |
 | + `SetCanCount(bool)` | `void` | Set the canCount property, when setting it to true it will start counting, otherwise is stops |
-| + `SetTimerLenght(float)` | `void` | Set the timer lenght, when resetting it will use this number |
-| + `GetCurrentTimerLenght` | `float` | Get the timer it's current lenght |
+| + `SetTimerLenght(float)` | `void` | Set the timer length, when resetting it will use this number |
+| + `GetCurrentTimerLenght` | `float` | Get the timer it's current length |
 | + `GetCurrentTimerPercentage` | `float` | Calculates the percentage of the current timer relative to the progress. Return a number between 0-1 |
 | - `Counting` | `void` | The function that counts the timer. Calls events when it's needs to |
 
@@ -383,7 +383,7 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 | `onTimerDone` | An event for when the timer is done with counting |
 | `onTimerPassedThreshold` | An event for when the timer is has passed the threshold when counting up |
 | `onStart` | An event for when starting counting |
-| `onReset` | An event for when reseting the timer |
+| `onReset` | An event for when resetting the timer |
 
 <details>
   <summary>Timer class Unity inspector</summary>
@@ -399,11 +399,11 @@ You want to see how it works [Timer.cs](https://github.com/Team-Swamp/Codename-B
 # Vector extensions
 Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionality for various operations.
 
-> A importend note, the following examples and explanmations are for both `Vector2` and `Vector3` except the Z axis.
+> A important note, the following examples and explanations are for both `Vector2` and `Vector3` except the Z axis.
 
-> Writen by Bas
+> Written by Bas
 
-## Useage
+## Usage
 > Every method is public.
 
 > When a '*' is added, it means it's only for `Vector3`.
