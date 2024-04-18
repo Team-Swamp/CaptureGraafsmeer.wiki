@@ -3,8 +3,6 @@ We are making a geo location based route walker, with interactable object where 
 List of big features:
 * [Geo location](#geo-location)
 * [Photobook](#photobook)
-* Swiping
-* Camera controller
 * [Full documentation](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Full-code-documentation)
 
 # Geo location
