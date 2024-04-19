@@ -1,24 +1,25 @@
 This is a wiki page with the full documentation of every piece of code. Any class can be found here.
+
 > Some feature were made during our practice exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
-* [Animation Controller](#animation-Controller) - William
-* Camera panel - Martijn
-* [Enum extensions](#enum-extensions) - Bas
-* [Geo location](#geo-location) - Bas
-* [Menu's](#menu's) - William
-* [Photo taking](#photo-taking) - Bas
-* [Object Interaction Ray](#object-Interaction-Ray) - Martijn
-* [Photobook](#photobook) - Bas
-* Route highlighter - William
-* [Scene switcher](#scene-switcher) - Bas
-* [Timer](#timer) - Bas
-* [Vector extensions](#vector-extensions) - Bas
+- [Animation Controller](#animation-Controller) - William
+- Camera panel - Martijn
+- [Enum extensions](#enum-extensions) - Bas
+- [Geo location](#geo-location) - Bas
+- [Menu's](#menu's) - William
+- [Photo taking](#photo-taking) - Bas
+- [Object Interaction Ray](#object-Interaction-Ray) - Martijn
+- [Photobook](#photobook) - Bas
+- [Route highlighter ](#Route-Highlighter)- William
+- [Scene switcher](#scene-switcher) - Bas
+- [Timer](#timer) - Bas
+- [Vector extensions](#vector-extensions) - Bas
 
 # Animation Controller
 
 The animation controller is a simple script that controls the animations of either the player or the NPC. This works by creating triggers that will decide whether an animation gets played.
 
->Written by William
+> Written by William
 
 ## Usage
 
@@ -51,82 +52,121 @@ The script requires a component of the type Animator. Otherwise it will not func
 If u wish to take a closer look at the script [Animation Controller](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/Animation/AnimationController.cs).
 
 # Enum extensions
+
 This is a static class that improve the usage of enum with custom attributes.
->Write by Bas
+
+> Write by Bas
 
 ## Usage
+
 > Every method it public.
 
 | Methods | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `GetString(Enum)` | `string` | Get the string of an enum type. If not existing returns empty string |
 | `GetChar(Enum)` | `char` | Get the char of an enum type. If not existing returns empty char ('\0') |
 | `GetVector2(Enum)` | `Vector2` | Get the Vector2 of an enum type. If not existing returns vector2.zero |
 | `GetVector3(Enum)` | `Vector3` | Get the Vector3 of an enum type. If not existing returns vector3.zero |
-| `GetRandomEnumValue` | `T` |  Retrieves a random enum value of the specified type. Returns a random enum value of type T |
+| `GetRandomEnumValue` | `T` | Retrieves a random enum value of the specified type. Returns a random enum value of type T |
 
 <details>
   <summary>Vector3 use case</summary>
-  
-  <p>Vector 3 attributes</p>
 
-  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/052f84d0-f279-41da-afa6-082024da90d4)<br>
-  <p>Enum with Vector3</p>
+<p>Vector 3 attributes</p>
 
-  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/2e16891d-bc5f-419e-9c76-a5b76c15f622)<br>
-  <p>Using the enums Vector3</p>
+<br>
+ <p>Enum with Vector3</p>
 
-  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/99e0b943-8f86-4ae7-be37-54e3c1a74158)
+<br>
+ <p>Using the enums Vector3</p>
+
 </details>
 
 <details>
   <summary>GetRandomEnumValue use case</summary>
-  
-  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/f9b569e6-b33a-45a2-bccb-c7dd38cdf095)
+
 </details>
 
 ## Source
+
 ### Static class
+
 [EnumExtensions.cs](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Extensions/EnumExtensions.cs)
 
 ### Attributes
+
 1. [CharValue](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/CharValue.cs)
 2. [StringValue](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/StringValue.cs)
 3. [Vector2Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
 4. [Vector3Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
 
+# Route Highlighter
+
+The Route Highlighter is a simple system that draws a line between all the points in a list. The lines will indicate the route that you need to walk, and will update accordingly.
+
+## Usage
+
+### Flowchart
+
+```mermaid
+graph TD;
+    Start --> DrawLines;
+    DrawLines --> WalkToWaypoint;
+    WalkToWaypoint --> RemovePreviousLine;
+    RemovePreviousLine --> |if LastWaypoint | Done
+    RemovePreviousLine --> |if not LastWaypoint | RedrawLines 
+```
+
+### Visual
+
+- GIF moet nog worden toegevoegt.
+
+## Settings
+
+| Methods | Return | Description |
+| --- | --- | --- |
+| `-UpdateLine()` | `void` | This function will create the line between all of the designated points in the list |
+| `-RemoveLine()` | `void` | This function will remove the previous line and reupdate all the current lines. This also takes care of disabling the lines when you've finished the route |
+
+## Source
+
+[Route Highlighter](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/RouteHighlighter.cs)
+
 # Geo location
+
 We aim to provide precise real-time user location within the game. This is achieved by retrieving latitude and longitude coordinates from Google Maps and converting them into meters. We utilize the formula: (`latitude and longitude` * `π` / `180`) * `Earth's radius` (6378137 meters), the 180 is the amount of degrees of a half circle. We convert the coordinates to meters because the scale of the area would be incorrect when using the raw coordinates due to the curvature of the Earth.
 
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
->Write by Bas
 
->Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#geo-location).
+> Write by Bas
+
+> Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#geo-location).
 
 ## Usage
 
 | GeoPositionText | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `UpdateLocation(Vector2 ?)` | `void` | Updates the location of the gameobject via the coordinates |
 | `ConvertToMeters(double, double)` | `(double, double)` | Converts latitude & longitude to meters |
 
 | CoordinatesTransform | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `SetText(float, float)` | `void` | Set the current position of the player in text |
 
-<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" width="200"/>
-
 ## Source
+
 See here all the used classes fully:
-* [CoordinatesTransform.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/CoordinatesTransform.cs)
-* [LocationPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/LocationPermission.cs)
-* [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
+
+- [CoordinatesTransform.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/CoordinatesTransform.cs)
+- [LocationPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/LocationPermission.cs)
+- [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
 
 # Menu's
 
 The UI scripts I made serve 2 purposes. The settings script's purpose is loading, saving and creating the settings. The MenuSwitcher's purpose is switching from one menu to another without too much hassle.
 
 ## Usage
+
 ### Settings
 
 | Methods | Return | Description |
@@ -154,33 +194,37 @@ The UI scripts I made serve 2 purposes. The settings script's purpose is loading
 
 If u wish to take a closer look at the scripts:
 
-* [Settings Menu](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Menus/SettingsMenu.cs)
-* [Menu Switcher](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Menus/SwitchMenus.cs)
+- [Settings Menu](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Menus/SettingsMenu.cs)
+- [Menu Switcher](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Menus/SwitchMenus.cs)
 
 # Photo taking
+
 A seamless photo taking system. This will be used for the interactable points of intress. These photo's will be used for the photo book.
 
 > Written by Bas
 
 ## Usage
+
 | PhotoData methods | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | + `SaveTexture(Texture2D)` | `void` | Save the texture to a byte array |
 | + `LoadTexture()` | `Texture2D ` | Load the texture from the saved byte array |
 
 | PhotoTaker methods | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | + `StartCamera()` | `void` | Will start the assign camera to play and will apply it to the live camera image |
 | + `TakePhoto()` | `void` | Captures the current frame and applies it to the photo image |
 | - `FindCamera()` | `void` | Finds a available camera to make photos with, if there aren't any it will give an error |
 | - `CaptureFrame(WebCamTexture)` | `Texture2D ` | Returns a texture with this frame's camera texture |
 
 ## Source
-* [PhotoTaker.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoCamera/PhotoTaker.cs)
-* [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs)
-* [CameraPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/CameraPermission.cs)
+
+- [PhotoTaker.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoCamera/PhotoTaker.cs)
+- [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs)
+- [CameraPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/CameraPermission.cs)
 
 # Object Interaction Ray
+
 The Object Interaction Ray is a versatile tool designed to enhance gameplay across various platforms, including PC, mobile, and tablet devices. With its universal functionality, players can seamlessly click and interact with in-game elements, ensuring a smooth and immersive gaming experience regardless of the device they're using. This intuitive feature adds depth and engagement to gameplay, allowing users to effortlessly navigate and engage with the virtual world at their fingertips.
 
 > Written by Martijn
@@ -188,37 +232,36 @@ The Object Interaction Ray is a versatile tool designed to enhance gameplay acro
 ## Usage
 
 | Methods | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | - `GetMousePosition` | `Vector3` | Gets the position of the mouse / finger on the touchscreen |
 | - `Interact` | `void` | Shoots out a raycast in the direction of GetMousePosition, that when it hits an object with the INTERACTABLE_TAG invokes an event |
 
 | Events | Description |
-| ---------|----------|
+| --- | --- |
 | `onInteract` | The event that triggers when the ray from Interact collides with this object. |
 
 <details>
   <summary>Interaction Ray Preview</summary>
- 
-  ![InteractRaygif](https://github.com/Team-Swamp/IceBites/assets/70641223/2c7f4aac-3282-4ef1-930b-981683a2d5b6)
+
 </details>
 
 ## Source
 
-* [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Player/Input%20Parser/InputParser.cs)
-* [Interactable Object](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
+- [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Player/Input%20Parser/InputParser.cs)
+- [Interactable Object](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
 
 # Photobook
+
 To learn about Amsterdam-Oost you have a photobook. In here there are missing photo's. When you have taken a photo you will see it in the book with information about so you can learn form it. You can flip through the pages and see you collection. This will be saved between play session, even if you accidentally close the game.
 
 > Written by Bas
 
 > Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#photobook).
 
-<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/30b1aa98-d304-4c75-9692-a4d0ed8196c3" alt="drawing" width="200"/>
-
 ## Usage
+
 | PhotoBook | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | + `OpenNextPage()` | `void` | Opens the next page with animation |
 | + `CloseCurrentPage()` | `void` | Close the current page with animation |
 | + `SetCurrentPageProperties()` | `void` | Finds the correct page and set its properties |
@@ -227,7 +270,7 @@ To learn about Amsterdam-Oost you have a photobook. In here there are missing ph
 | - `ViewPages()` | `void` | Will show the current page, the others will not |
 
 | Page | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | + `SetProperties()` | `void` | Set the title, photo and info text of this page |
 | + `ForceClose()` | `void` | Closes this page, without questions |
 | + `ForceOpen()` | `void` | Opens this page, without questions |
@@ -235,12 +278,12 @@ To learn about Amsterdam-Oost you have a photobook. In here there are missing ph
 | - `AnimateScale(Vector3)` | `IEnumerator` | Will over time transform to the target `Vector3` with the animation curve |
 
 | PhotoInteractable | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | + `SetPhotoData()` | `void` | Set this PhotoInteractable as the current in the `PhotoTaker` |
 | + `GetInfo()` | `string` | Get the text to show in the page, if visited will show the text for it, otherwise the default text |
 | + `SaveTexture(Texture2D)` | `void` | Save the texture to a byte array |
 | + `GetTexture()` | `Texture2D` | Get the texture to show, if this is visited it will show the made photo, otherwise the default texture |
-| - `LoadTexture()` | `Texture2D` | Load the texture from the saved byte array |                                                       
+| - `LoadTexture()` | `Texture2D` | Load the texture from the saved byte array |
 
 ### UML
 
@@ -333,29 +376,30 @@ classDiagram
 ```
 
 ## Source
+
 Also take a look at [photo taking](#photo-taking), here you can see how photos are made.
 
-* [PhotoBook.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoBook.cs) - The photobook with all pages
-* [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and information
-* [PhotoInteractable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/PhotoInteractable.cs) - The clickable object to make photo's of
-* [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs) - Data for the photos
+- [PhotoBook.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/PhotoBook.cs) - The photobook with all pages
+- [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and information
+- [PhotoInteractable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/PhotoInteractable.cs) - The clickable object to make photo's of
+- [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs) - Data for the photos
 
 # Scene switcher
 
 This is a simple class to make the switch and loading of scene simple.
 
->Written by Bas
+> Written by Bas
 
 ## Usage
 
-| Method                    | Return        | Description                                                                                                                       |
-| ------------------------- | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| + `LoadScene()`           | `void`        | Load the scene that is set (sceneToLoad property)                                                                                 |
-| + `LoadSceneAsync()`      | `Ienumerator` | This is a coroutine to load a new scene asynchronously. This allows for the progress of scene loading to be logged and displayed. |
-| + `SetAndLoadScene()`     | `void`        | Set the sceneToLoad property to a new scene, if this succeeds it will load it, otherwise it will give an error                    |
-| +`SetAndLoadSceneAsync()` | `void`        | Set the sceneToLoad property to a new scene, if the scene exists it will load it asynchronously. Otherwise it will give an error  |
-| + `SetSceneToLoad()`      | `bool`        | Set the sceneToLoad property to a new scene, if it's not in the build settings you will get an error                              |
-| - `SceneExists(string)`   | `bool`        | Looks at the build settings if the given scene is in it.                                                                          |
+| Method | Return | Description |
+| --- | --- | --- |
+| + `LoadScene()` | `void` | Load the scene that is set (sceneToLoad property) |
+| + `LoadSceneAsync()` | `Ienumerator` | This is a coroutine to load a new scene asynchronously. This allows for the progress of scene loading to be logged and displayed. |
+| + `SetAndLoadScene()` | `void` | Set the sceneToLoad property to a new scene, if this succeeds it will load it, otherwise it will give an error |
+| +`SetAndLoadSceneAsync()` | `void` | Set the sceneToLoad property to a new scene, if the scene exists it will load it asynchronously. Otherwise it will give an error |
+| + `SetSceneToLoad()` | `bool` | Set the sceneToLoad property to a new scene, if it's not in the build settings you will get an error |
+| - `SceneExists(string)` | `bool` | Looks at the build settings if the given scene is in it. |
 
 ## Source
 
@@ -365,12 +409,12 @@ You want to see how it works [SceneSwitcher.cs](https://github.com/Team-Swamp/Co
 
 A easy to use timer class. With multiple events that can be used. There is an editor script that enhances the usage of the timer class.
 
->Written by Bas
+> Written by Bas
 
 ## Usage
 
 | Methods | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | + `ResetTimer` | `void` | Reset the timer to startingTime and calls the onReset event |
 | + `SetCanCount(bool)` | `void` | Set the canCount property, when setting it to true it will start counting, otherwise is stops |
 | + `SetTimerLenght(float)` | `void` | Set the timer length, when resetting it will use this number |
@@ -379,7 +423,7 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 | - `Counting` | `void` | The function that counts the timer. Calls events when it's needs to |
 
 | Events | Description |
-| ---------|----------|
+| --- | --- |
 | `onTimerDone` | An event for when the timer is done with counting |
 | `onTimerPassedThreshold` | An event for when the timer is has passed the threshold when counting up |
 | `onStart` | An event for when starting counting |
@@ -387,9 +431,7 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 
 <details>
   <summary>Timer class Unity inspector</summary>
-  
-  ![image](https://github.com/Team-Swamp/IceBites/assets/70578065/5731afc7-c8e0-439f-ab91-4bfe691c0f0f)
-  ![image](https://github.com/Team-Swamp/IceBites/assets/70578065/7cf18728-7e18-4d26-99f2-fec861d51c29)
+
 </details>
 
 ## Source
@@ -397,6 +439,7 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 You want to see how it works [Timer.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/Timer.cs), there is also a custom [editor script](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Editor/TimerEditor.cs) for it.
 
 # Vector extensions
+
 Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionality for various operations.
 
 > A important note, the following examples and explanations are for both `Vector2` and `Vector3` except the Z axis.
@@ -404,6 +447,7 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 > Written by Bas
 
 ## Usage
+
 > Every method is public.
 
 > When a '*' is added, it means it's only for `Vector3`.
@@ -411,15 +455,17 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 > When a '?' is added, it means that it's optional.
 
 ### Set
+
 | Set method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `SetX(float)` | This `Vector3` / `Vector2` | Change the X vector of this `Vector3` / `Vector2` |
 | `SetY(float)` | This `Vector3` / `Vector2` | Change the Y vector of this `Vector3` / `Vector2` |
 | `SetZ(float)` | This `Vector3` | Change the Z vector of this `Vector3` |
 
 ### Add
+
 | Add method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `Add(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Add the Axis of two `Vector3` / `Vector2` into one. |
 | `AddX(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Add the X Axis of two `Vector3` / `Vector2` into one |
 | `AddY(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Add the Y Axis of two `Vector3` / `Vector2` into one |
@@ -430,32 +476,35 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 | `AddZ(float)` | This `Vector3` | Add the specified value to the Z Axis of this `Vector3` |
 
 ### Subtract
+
 | Subtract method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `Subtract(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Subtract the Axis of the second `Vector3` / `Vector2` from the first `Vector3` / `Vector2`and return the result |
 | `SubtractX(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Subtract the X Axis of the second `Vector3` / `Vector2` from the first Vector3 and return the result |
 | `SubtractY(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Subtract the Y Axis of the second `Vector3` / `Vector2` from the first Vector3 and return the result |
 | `SubtractZ(Vector3)` | This `Vector3` | Subtract the Z Axis of the second `Vector3` from the first Vector3 and return the result |
-| `Subtract(float, float, *float)`  | This `Vector3` / `Vector2` | Subtract the specified values from the Axis of this `Vector3` / `Vector2` |
+| `Subtract(float, float, *float)` | This `Vector3` / `Vector2` | Subtract the specified values from the Axis of this `Vector3` / `Vector2` |
 | `SubtractX(float)` | This `Vector3` / `Vector2` | Subtract the specified value from the X Axis of this `Vector3` / `Vector2` |
 | `SubtractY(float)` | This `Vector3` / `Vector2` | Subtract the specified value from the Y Axis of this `Vector3` / `Vector2` |
 | `SubtractZ(float)` | This `Vector3` | Subtract the specified value from the Z Axis of this `Vector3` |
 
 ### Multiply
+
 | Multiply method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `Multiply(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Multiply the Axis of this `Vector3` / `Vector2` with the corresponding Axis of another `Vector3` / `Vector2` and return the result |
 | `MultiplyX(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Multiply the X Axis of this `Vector3` / `Vector2` with the X Axis of another Vector3 and return the result |
 | `MultiplyY(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Multiply the Y Axis of this `Vector3` / `Vector2` with the Y Axis of another Vector3 and return the result |
 | `MultiplyZ(Vector3)` | This `Vector3` | Multiply the Z Axis of this `Vector3` with the Z Axis of another Vector3 and return the result |
-| `Multiply(float, float, *float)`  | This `Vector3` / `Vector2` | Multiply the specified values with the Axis of this `Vector3` / `Vector2` |
+| `Multiply(float, float, *float)` | This `Vector3` / `Vector2` | Multiply the specified values with the Axis of this `Vector3` / `Vector2` |
 | `MultiplyX(float)` | This `Vector3` / `Vector2` | Multiply the specified value with the X Axis of this `Vector3` / `Vector2` |
 | `MultiplyY(float)` | This `Vector3` / `Vector2` | Multiply the specified value from the Y Axis of this `Vector3` / `Vector2` |
 | `MultiplyZ(float)` | This `Vector3` | Multiply the specified value from the Z Axis of this `Vector3` |
 
 ### Divide
+
 | Divide method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `Divide(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Divide the Axis of this `Vector3` / `Vector2` by the corresponding Axis of another `Vector3` / `Vector2` and return the result |
 | `DivideX(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Divide the X Axis of this `Vector3` / `Vector2` by the X Axis of another `Vector3` / `Vector2` and return the result |
 | `DivideY(Vector3 / Vector2)` | This `Vector3` / `Vector2` | Divide the X Axis of this `Vector3` / `Vector2` by the X Axis of another `Vector3` / `Vector2` and return the result |
@@ -466,8 +515,9 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 | `DivideZ(float)` | This `Vector3` | Divide the specified value from the Z Axis of this `Vector3` |
 
 ### Compare
+
 | Compare method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `Compare(Vector3 / Vector2, ?float)` | `Bool` | Compare two `Vector3` / `Vector2` with an optional margin for floating-point precision |
 | `CompareX(Vector3 / Vector2, ?float)` | `Bool` | Compare the X axis of two `Vector3` / `Vector2` with an optional margin for floating-point precision |
 | `CompareY(Vector3 / Vector2, ?float)` | `Bool` | Compare the Y axis of two `Vector3` / `Vector2` with an optional margin for floating-point precision |
@@ -477,32 +527,36 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 | `CompareZ(float, ?float)` | `Bool` | Compare a `float` value with the Z Axis of this `Vector3` / `Vector2` with an optional margin for floating-point precision |
 
 ### Randomize
+
 | Randomize method | Return | Description |
-| ---------|----------|----------|
-| `Randomize(Vector2, Vector2, Vector2)`  | This `Vector3` / `Vector2` | Randomize the X & Y (& Z) axis of this `Vector3` / `Vector2` within specified ranges |
-| `Randomize(Vector2)`  | This `Vector3` / `Vector2` | Randomize the X & Y (& Z) axis of this `Vector3` / `Vector2` within the specified range |
-| `RandomizeUniform(Vector2)`  | This `Vector3` / `Vector2` | Randomize all axis of this `Vector3` / `Vector2` with the same random number within the specified range |
-| `RandomizeX(Vector2)`  | This `Vector3` / `Vector2` | Randomize the X axis of this `Vector3` / `Vector2` within a specified range |
-| `RandomizeY(Vector2)`  | This `Vector3` / `Vector2` | Randomize the Y axis of this `Vector3` / `Vector2` within a specified range |
-| `RandomizeZ(Vector2)`  | This `Vector3` / `Vector2` | Randomize the Z axis of this `Vector3` within a specified range |
+| --- | --- | --- |
+| `Randomize(Vector2, Vector2, Vector2)` | This `Vector3` / `Vector2` | Randomize the X & Y (& Z) axis of this `Vector3` / `Vector2` within specified ranges |
+| `Randomize(Vector2)` | This `Vector3` / `Vector2` | Randomize the X & Y (& Z) axis of this `Vector3` / `Vector2` within the specified range |
+| `RandomizeUniform(Vector2)` | This `Vector3` / `Vector2` | Randomize all axis of this `Vector3` / `Vector2` with the same random number within the specified range |
+| `RandomizeX(Vector2)` | This `Vector3` / `Vector2` | Randomize the X axis of this `Vector3` / `Vector2` within a specified range |
+| `RandomizeY(Vector2)` | This `Vector3` / `Vector2` | Randomize the Y axis of this `Vector3` / `Vector2` within a specified range |
+| `RandomizeZ(Vector2)` | This `Vector3` / `Vector2` | Randomize the Z axis of this `Vector3` within a specified range |
 
 ### Invert
+
 | Invert method | Return | Description |
-| ---------|----------|----------|
-| `Invert()`  | This `Vector3` / `Vector2` | Invert all axis of this `Vector3` / `Vector2` |
-| `InvertX()`  | This `Vector3` / `Vector2` | Invert the X axis of this `Vector3` / `Vector2` |
-| `InvertY()`  | This `Vector3` / `Vector2` | Invert the Y axis of this `Vector3` / `Vector2` |
-| `InvertZ()`  | This `Vector3` / `Vector2` | Invert the X axis of this `Vector3` |
+| --- | --- | --- |
+| `Invert()` | This `Vector3` / `Vector2` | Invert all axis of this `Vector3` / `Vector2` |
+| `InvertX()` | This `Vector3` / `Vector2` | Invert the X axis of this `Vector3` / `Vector2` |
+| `InvertY()` | This `Vector3` / `Vector2` | Invert the Y axis of this `Vector3` / `Vector2` |
+| `InvertZ()` | This `Vector3` / `Vector2` | Invert the X axis of this `Vector3` |
 
 ### Midpoint
+
 | Midpoint method | Return | Description |
-| ---------|----------|----------|
-| `Midpoint(Vector3 / Vector2)`  | New `Vector3` / `Vector2` | Calculate the midpoint between two `Vector3` / `Vector2` |
-| `WeightedAverage(Vector3 / Vector2, float)`  | New `Vector3` / `Vector2` | Calculate the weighted average of two `Vector3` / `Vector2` based on specified weight |
+| --- | --- | --- |
+| `Midpoint(Vector3 / Vector2)` | New `Vector3` / `Vector2` | Calculate the midpoint between two `Vector3` / `Vector2` |
+| `WeightedAverage(Vector3 / Vector2, float)` | New `Vector3` / `Vector2` | Calculate the weighted average of two `Vector3` / `Vector2` based on specified weight |
 
 ### IsWithinRange
+
 | IsWithinRange method | Return | Description |
-| ---------|----------|----------|
+| --- | --- | --- |
 | `IsWithinRange(Vector3 / Vector2, float)` | `Bool` | Checks if this `Vector3` / `Vector2` is within the specified range of another `Vector3` / `Vector2` |
 | `IsXWithinRange(Vector3 / Vector2, float)` | `Bool` | Checks if the X Axis of this `Vector3` / `Vector2` is within the specified range of the X Axis of another `Vector3` / `Vector2` |
 | `IsYWithinRange(Vector3 / Vector2, float)` | `Bool` | Checks if the Y Axis of this `Vector3` / `Vector2` is within the specified range of the X Axis of another `Vector3` / `Vector2` |
