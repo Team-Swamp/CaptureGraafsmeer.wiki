@@ -28,5 +28,7 @@ This is our game engine of choice. This is the one we have the most experience i
 
 * Why not Unreal?
   * 2/3 developers and 1/3 artist in the team have not used Unreal.
+  * There could be problems for the mobile development.
 * Why not Godot?
   * Nobody has used this yet.
+* Other game engines where not discussed.
