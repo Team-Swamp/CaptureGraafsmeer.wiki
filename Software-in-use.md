@@ -3,7 +3,7 @@
 | Unity | The game engine of use | [More info here](#unity) |
 | Github desktop | We use this to push, pull and fix merge conflicts on this repo |  |
 | Power Point | With this we will make the sprint reviews presentations |  |
-| Discord | The main way we will communicate | Only used be this development team |
+| Discord | The main way we will communicate | Only used by this development team |
 | Teams | Here we will share our presentations and documents. Also used for outside connections | Only accessible if allowed in Media College Teams |
 | Trello | This is used for planning and [scrum board](https://trello.com/b/9nVWXrSX/examen-trello) |  |
 | Spotify | We like music, so we have a playlist we listen to together during our exams | [The playlist](https://open.spotify.com/playlist/7cMNBDvHyAgNNINpjQO9JO?si=dc8ee477cea84ffc) |
