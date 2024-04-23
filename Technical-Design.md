@@ -16,6 +16,7 @@ This methodology ensures an accurate navigation experience for users exploring A
 
 # Photobook
 > Writen by Bas
+
 > Art by Taquila
 
 To learn about Amsterdam-oost you have a photobook. I here there are missing photo's. When you have taken a photo you will see it in the book with infotmartion about so you can learn form it. You can flip throught the pages and see you collection. This will be saved between play session, even if you accedentally close the game.
