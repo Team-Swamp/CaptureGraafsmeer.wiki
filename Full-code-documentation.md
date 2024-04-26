@@ -163,9 +163,20 @@ See here all the used classes fully:
 - [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
 
 # Introduction
-text
+The client asked if we could add an introdution to the game, so we made a simple introduction. It's a panel with mulitple pages there you can go through, there is a photo and some text in each. It will also show when playing for the first time. It can be closed, only when having seen the last page.
 
 ## Usage
+
+| IntroductionPopup | Return | Description |
+| --- | --- | --- |
+| - `AnimateScale(Vector3)` | `IEnumerator ` | Scales the pop-up form nothing to almost full display, or otherwise |
+| + `Open()` | `void` | Opens the information panel with a small growing animation |
+| + `Close()` | `void` | Closes the information panel with a small shrinking animation |
+| + `GetNextInfo()` | `void` | Get the next info for displacement. |
+| + `GetBackInfo()` | `void` | Get the previous info for displacement. |
+| # `SetCurrentItem(bool)` | `void` | Set the current item to display. Plus changes pagination dots colors. |
+| - `InitPaginationDots()` | `void` | Initialize the pagination dots of the introduction pop-up |
+| - `Activate()` | `void` | Activete the pop-up with a delay |
 
 ## Source
 - [IntroductionPopup.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/Introduction/IntroductionPopup.cs)
