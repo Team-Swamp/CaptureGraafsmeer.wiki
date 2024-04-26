@@ -3,7 +3,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 > Some feature were made during our practice exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
 - [Animation Controller](#animation-Controller) - William
-- Camera panel - Martijn
+- [Camera panel](#camera-panel) - Martijn
 - [Enum extensions](#enum-extensions) - Bas
 - [Geo location](#geo-location) - Bas
 - [Introduction](#introduction) - Bas
@@ -52,15 +52,31 @@ The script requires a component of the type Animator. Otherwise it will not func
 
 If u wish to take a closer look at the script [Animation Controller](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/Animation/AnimationController.cs).
 
+# Camera Panel
+
+The camera panel is a screen put in between the interaction of a point of interest and taking the photo.
+
+> Written by Martijn
+
+## Usage
+
+| Methods | Return | Description |
+| --- | --- | --- |
+| + `SetPanelData(PhotoData)` | `void` | Sets the information in the Camera Panel according to the values from the PhotoData Scriptable Object |
+
+## Source
+
+[Camera Panel](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoTaking/CameraPanel.cs)
+
 # Enum extensions
 
 This is a static class that improve the usage of enum with custom attributes.
 
-> Write by Bas
+> Written by Bas
 
 ## Usage
 
-> Every method it public.
+> Every method is public.
 
 | Methods | Return | Description |
 | --- | --- | --- |
@@ -126,8 +142,8 @@ graph TD;
 
 | Methods | Return | Description |
 | --- | --- | --- |
-| `-UpdateLine()` | `void` | This function will create the line between all of the designated points in the list |
-| `-RemoveLine()` | `void` | This function will remove the previous line and reupdate all the current lines. This also takes care of disabling the lines when you've finished the route |
+| - `UpdateLine()` | `void` | This function will create the line between all of the designated points in the list |
+| - `RemoveLine()` | `void` | This function will remove the previous line and reupdate all the current lines. This also takes care of disabling the lines when you've finished the route |
 
 ## Source
 
@@ -139,7 +155,7 @@ We aim to provide precise real-time user location within the game. This is achie
 
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
 
-> Write by Bas
+> Written by Bas
 
 > Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#geo-location).
 
@@ -193,24 +209,24 @@ The UI scripts I made serve 2 purposes. The settings script's purpose is loading
 
 | Methods | Return | Description |
 | --- | --- | --- |
-| `+LoadSettings()` | `void` | LoadSettings is a function that will check if there are any settings that have been changed from it's default value. If there weren't any changes it will load the default values. If there have been changes it will load those settings. |
-| `+ApplySettings()` | `void` | Apply settings is linked to the apply button. It saves a boolean into a playerpref which says that settings have been changed from it's default value |
-| `+SetVolume(float)` | `void` | This changes the volume and saves the value of the float into a playerpref. This is hooked up to a slider. |
-| `+SetQuality(int)` | `void` | This changes the quality of the game to the int that is selected. This is hooked up to a dropdown. The int being the value of the dropdown. |
-| `+SetFullscreen(bool)` | `void` | This sets the game to either fullscreen, or windowed. This is hooked up to a button |
-| `+SetResolution(int)` | `void` | This changes the Resolution of the game to the int that is selected. The int is the index of the resolution dropdown |
-| `-SetHighestQuality()` | `void` | This sets the game to the highest quality |
-| `-GetDefaultResolution()` | `void` | This gets the highest possible resolution it can get and then sets that as its default |
-| `-PopulateResolutions()` | `void` | This will fill the Resolution Dropdown with all the possible Resolutions it can find that are on the device. |
+| + `LoadSettings()` | `void` | LoadSettings is a function that will check if there are any settings that have been changed from it's default value. If there weren't any changes it will load the default values. If there have been changes it will load those settings. |
+| + `ApplySettings()` | `void` | Apply settings is linked to the apply button. It saves a boolean into a playerpref which says that settings have been changed from it's default value |
+| + `SetVolume(float)` | `void` | This changes the volume and saves the value of the float into a playerpref. This is hooked up to a slider. |
+| + `SetQuality(int)` | `void` | This changes the quality of the game to the int that is selected. This is hooked up to a dropdown. The int being the value of the dropdown. |
+| + `SetFullscreen(bool)` | `void` | This sets the game to either fullscreen, or windowed. This is hooked up to a button |
+| + `SetResolution(int)` | `void` | This changes the Resolution of the game to the int that is selected. The int is the index of the resolution dropdown |
+| - `SetHighestQuality()` | `void` | This sets the game to the highest quality |
+| - `GetDefaultResolution()` | `void` | This gets the highest possible resolution it can get and then sets that as its default |
+| - `PopulateResolutions()` | `void` | This will fill the Resolution Dropdown with all the possible Resolutions it can find that are on the device. |
 
 ### Menu Switcher
 
 | Method | Return | Description |
 | --- | --- | --- |
-| `+HideMenu(Gameobject)` | `void` | This will hide a specific Gameobject that is given through a unity event |
-| `+ActivateMenu(Gameobject)` | `void` | This will reveal/activate a specific Gameobject that is given through a unity event. |
-| `+TogglePauseGame()` | `void` | This will check if the game is paused, if it is not it will stop the timescale |
-| `+PausingEvent()` | `void` | This will invoke the PausingGame event which allows us to easily add what should happen once the game is paused. |
+| + `HideMenu(Gameobject)` | `void` | This will hide a specific Gameobject that is given through a unity event |
+| + `ActivateMenu(Gameobject)` | `void` | This will reveal/activate a specific Gameobject that is given through a unity event. |
+| + `TogglePauseGame()` | `void` | This will check if the game is paused, if it is not it will stop the timescale |
+| + `PausingEvent()` | `void` | This will invoke the PausingGame event which allows us to easily add what should happen once the game is paused. |
 
 ## Source
 
