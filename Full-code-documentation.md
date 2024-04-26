@@ -6,6 +6,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 - Camera panel - Martijn
 - [Enum extensions](#enum-extensions) - Bas
 - [Geo location](#geo-location) - Bas
+- [Introduction](#introduction) - Bas
 - [Menu's](#menu's) - William
 - [Photo taking](#photo-taking) - Bas
 - [Object Interaction Ray](#object-Interaction-Ray) - Martijn
@@ -160,6 +161,9 @@ See here all the used classes fully:
 - [CoordinatesTransform.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/CoordinatesTransform.cs)
 - [LocationPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/LocationPermission.cs)
 - [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
+
+# Introduction
+text
 
 # Menu's
 
