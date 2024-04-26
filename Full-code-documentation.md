@@ -4,6 +4,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 
 - [Animation Controller](#animation-Controller) - William
 - [Camera panel](#camera-panel) - Martijn
+- [Culling](#culling) - Bas & William
 - [Enum extensions](#enum-extensions) - Bas
 - [Geo location](#geo-location) - Bas
 - [Introduction](#introduction) - Bas
@@ -67,6 +68,30 @@ The camera panel is a screen put in between the interaction of a point of intere
 ## Source
 
 [Camera Panel](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoTaking/CameraPanel.cs)
+
+# Culling
+> Written by Bas & William
+
+To make the performance better we have of the game we will enable & disable objects if there in the camera view or not. We do this with 2 kinds of culling: [Frustum Culling](#frustumculling) & [Occlusion culling](#occlusion-culling)
+
+### Frustum culling
+
+Frustum culling is a technique used in computer graphics to increase rendering performance by eliminating objects that fall outside of the camera's view frustum, which is essentially the pyramid-shaped region in front of the camera. This process ensures that only objects within the camera's field of view are considered for rendering, reducing unnecessary calculations for objects that are not visible to the player.
+
+### Occlusion culling
+
+Occlusion culling in Unity prevents rendering calculations for GameObjects hidden from view, utilizing data generated during baking to determine visibility at runtime, enhancing performance by excluding unnecessary rendering operations.
+
+## Usage
+> Every method is private.
+| Methods | Return | Description |
+| --- | --- | --- |
+| `InitCullingObjects()` | `void` | This function initializes the culling objects by finding all GameObjects with the "Cullable" tag and caching their Renderer components |
+| `UpdateCullAbles()` | `void` | This function updates the visibility of culling objects by testing if they are within the camera's frustum and not occluded by other objects. |
+| `OcclusionCulling(ref bool, int)` | `void` | This function checks if the culling object is occluded by other objects by casting a ray from the camera to the object and checking if it hits any other objects. If it does, the object is set to be invisible. |
+
+## Source
+The class of [Culling](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Environment/FrustumCulling.cs).
 
 # Enum extensions
 
