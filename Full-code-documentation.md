@@ -84,6 +84,7 @@ Occlusion culling in Unity prevents rendering calculations for GameObjects hidde
 
 ## Usage
 > Every method is private.
+
 | Methods | Return | Description |
 | --- | --- | --- |
 | `InitCullingObjects()` | `void` | This function initializes the culling objects by finding all GameObjects with the "Cullable" tag and caching their Renderer components |
