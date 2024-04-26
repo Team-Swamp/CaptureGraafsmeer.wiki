@@ -165,6 +165,13 @@ See here all the used classes fully:
 # Introduction
 text
 
+## Usage
+
+## Source
+- [IntroductionPopup.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/Introduction/IntroductionPopup.cs)
+- [PageHolder.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PageHolder.cs)
+- [IScalable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/IScalable.cs)
+
 # Menu's
 
 The UI scripts I made serve 2 purposes. The settings script's purpose is loading, saving and creating the settings. The MenuSwitcher's purpose is switching from one menu to another without too much hassle.
