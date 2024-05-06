@@ -220,6 +220,8 @@ The client asked if we could add an introdution to the game, so we made a simple
 | - `InitPaginationDots()` | `void` | Initialize the pagination dots of the introduction pop-up |
 | - `Activate()` | `void` | Activete the pop-up with a delay |
 
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/54e647ff-30f3-4053-a236-82492d735faa" alt="drawing" width="200"/>
+
 ## Source
 - [IntroductionPopup.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/Introduction/IntroductionPopup.cs)
 - [PageHolder.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PageHolder.cs)
