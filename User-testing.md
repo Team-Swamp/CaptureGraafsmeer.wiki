@@ -7,6 +7,8 @@
 # How do we test?
 We will go to the Watergraafsmeer and usertest there in person with some or all team members and some testers. Then we start at the clients office and walk the route in game. We will note imported stuff said by the testers and we record the phone screen with audio of the microfoon.
 
+Then we will upload the video unlisted on YouTube. This will make it easier to show on this page what the feedback is/was. We are going to timestamp it and explain what we do with the feedback.
+
 #### Imported stuff
 1. The usertesting is in Dutch because our team, the testers, and clients are Dutch or living in the Netherlands.
 2. The usertesting is in the Dutch capital, so the audio is not great.
