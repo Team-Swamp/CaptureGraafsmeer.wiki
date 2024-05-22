@@ -1,4 +1,14 @@
-1. How do we test?
-2. What do we test?
-3. Videos of testing.
-4. Results
+# How do we test?
+We will go to the Watergraafsmeer and usertest there in person with some or all team members and some testers. Then we start at the clients office and walk the route in game. We will note imported stuff said by the testers and we record the phone screen with audio of the microfoon.
+
+#### Imported stuff
+1. The usertesting is in Dutch because our team, the testers, and clients are Dutch or living in the Netherlands.
+2. The usertesting is in the Dutch capital, so the audio is not great.
+3. There is no face cam or filming of the users, because the game takes over the camera permisson in the game.
+
+
+# Tests
+>video link here with text
+
+# Result
+The game can be better.
