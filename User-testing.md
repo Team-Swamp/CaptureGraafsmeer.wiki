@@ -39,7 +39,7 @@ Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
   * This will be resolved by adding a new first introduction page that includes a welcome message with the name of the game/application, its purpose, and information about who made it.
 * ["Lopen"](https://youtu.be/30PXdLK1DEQ?si=UItc95tAjjoBwg3V&t=1565) When asked what was not fun about the game, the user mentioned the walking.
   * No action will be taken as walking is an essential aspect of the game.
-["Wat meer gebouwtjes er bij."](https://www.youtube.com/watch?v=30PXdLK1DEQ) When asked what he would add if he could, the user suggested adding more points of interest.
+* ["Wat meer gebouwtjes er bij."](https://www.youtube.com/watch?v=30PXdLK1DEQ) When asked what he would add if he could, the user suggested adding more points of interest.
   * This will be fixed. This was a test version of the game, it was on porous limited.
 
 ## User 2
