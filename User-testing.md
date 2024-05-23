@@ -15,7 +15,6 @@ Then we will upload the video unlisted on YouTube. This will make it easier to s
 
 # Tests
 ## User 1
->video link here with text
 Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
 
 * ["Oh, je moet draaien met je vinger?"](https://youtu.be/30PXdLK1DEQ?si=l6rs096E023gGFve&t=50) The user was confused about how to turn the camera. They thought that rotating the phone would automatically rotate the camera, but instead, they needed to use their finger to do so.
@@ -43,7 +42,6 @@ Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
   * This will be fixed. This was a test version of the game, it was on porous limited.
 
 ## User 2
->video link here with text
 Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 
 # Result
