@@ -32,7 +32,6 @@ Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
 * [Lisa: "Is het nog steeds duidelijk welke kant je op moet?"](https://youtu.be/30PXdLK1DEQ?si=1_QfqlD1Sx-ee0lt&t=409) Lisa asked the user if the route following is still clear. The user said yes, doesn't mind it's a little bit inaccurate.
   * No action taken, it's positive feedback.
 
-* [lijn loesoe](https://youtu.be/30PXdLK1DEQ?si=J_beX9xh4xgMJBZm&t=457)
 * ["Waar eindige we waaneer we klaar zijn?"](https://youtu.be/30PXdLK1DEQ?si=peNuRcmrjqlx-98N&t=672) The user asked where the end of the route is.
   * This will be addressed by adding a bird's eye view of the area with the entire route highlighted to the introduction.
 
@@ -53,6 +52,39 @@ Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
 
 ## User 2
 Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
+
+* ["Het is de enigste knop, daar moet het wel in zitten"](https://youtu.be/Zdq3RH9BGj4?si=qe0s-m9Sq5tiYkj-&t=83) When asked if it was clear where the photo would end up, the user mentioned that since it's the only button on the screen, it should be obvious.
+  * Enhance clarity by either flashing the button or including a mention of it in the introduction.
+
+* ["Wanner ik een foto heb gemaakt kan ik nog op het gebouw drukken."](https://youtu.be/Zdq3RH9BGj4?si=QoessOv2tLRMZ47E&t=141) The user mentioned that after taking a photo, they could still click on the building and retake the photo, which was irritating because they were moving the camera.
+  * Implement a solution where users are allowed only one attempt to take a photo, preventing further interaction with the building after the first photo is taken.
+
+* ["Boven of onder?"](https://youtu.be/Zdq3RH9BGj4?si=T-tV5NDNy35j_V1R&t=217) The user was confused about where to walk because there was a stair on the left, but the road ahead seemed straight.
+  * To enhance clarity, Lisa has explained how she designed the map and specifically mention that she omitted drawing the road beyond this point to prevent confusion and provide clearer guidance.
+
+* ["Oh, mijn lijn is nu weg."](https://youtu.be/Zdq3RH9BGj4?si=ot1GmY6VlOMoItNY&t=336) The user got confused because the red line they were following suddenly disappeared.
+  * This is a critical issue that needs to be addressed. If not fixed, users won't be able to follow the route. Implement measures to ensure that the red line remains visible throughout the entire route without unexpected disappearance.
+
+* ["Is dit een gepolijste of een grove versie?"](https://youtu.be/Zdq3RH9BGj4?si=e2zUnijIRfFb24I5&t=400) The user asked if this was a polished or rough version of the game.
+  *  Clarify that this is a user test version and not the final version of the game.
+
+* ["Je kan niet inzoomen voor de foto."](https://youtu.be/Zdq3RH9BGj4?si=f8vmN6dGqjYJBXAj&t=459) The user was disappointed to discover that they could not zoom in when taking a photo.
+  * This is considered a small additional feature and will not be addressed.
+
+* ["Misschien een idee om overige foto's te kunnen maken."](https://youtu.be/Zdq3RH9BGj4?si=wJKT6lzCG5oHABq2&t=876) The user suggests the idea of being able to take photos at any time.
+  * While this idea would be enjoyable, it falls outside the scope of the project's current timeframe and will not be implemented.
+
+* ["De fotoboek werkt op het moment niet goed."](https://youtu.be/Zdq3RH9BGj4?si=ePepl7k7dtQRgnAR&t=1104) The user was trying to flip through the pages of the photo book but couldn't get it to work. They were swiping on the page to flip it.
+  * To address this issue, consider changing the color of the arrows or adjusting their placement to improve visibility and usability.
+
+* ["Volgens mij is het aan het chrashen?"](https://youtu.be/Zdq3RH9BGj4?si=93Ujc8jXg4HlZk-r&t=1252) The user mentioned that the game crashed.
+  * Although the game worked fine after restarting, it's crucial to investigate why the crash occurred and address any underlying issues to prevent future occurrences.
+
+* ["Doel einde is wel behaald."](https://youtu.be/Zdq3RH9BGj4?si=82u4Yw5fCraO9z5E&t=1344) When asked about their thoughts on the idea and its goal, the user stated that the goal has been achieved.
+  * No action taken, it's positive feedback.
+
+* ["Verschil tussen voet- fiest- auto paden."](https://youtu.be/Zdq3RH9BGj4?si=7gKDMpVRiRzTrEWS&t=1528) After being asked what he would change, the user suggests implementing clearer distinctions between pedestrian, bike, and car paths.
+  * While this is a good idea, it falls outside the scope of the current project.
 
 # Result
 The game can be better.
