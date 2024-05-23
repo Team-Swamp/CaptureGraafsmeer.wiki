@@ -1,6 +1,9 @@
 * [User test 1](#user-1)
 * [User test 2](#user-2)
 * [Result](#result)
+  * [Positive Feedback](#positive-feedback)
+  * [Areas for Improvement](#areas-for-improvement)
+  * [Next Steps](#next-steps)
 
 # How do we test?
 We will go to the Watergraafsmeer and usertest there in person with some or all team members and some testers. Then we start at the clients office and walk the route in game. We will note imported stuff said by the testers and we record the phone screen with audio of the microfoon.
@@ -87,4 +90,23 @@ Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
   * While this is a good idea, it falls outside the scope of the current project.
 
 # Result
-The game can be better.
+After conducting user tests with multiple participants, it became evident that while the game showed promise, there were several areas that needed improvement. Users provided valuable feedback, pointing out both positive aspects and areas for enhancement.
+
+## Positive Feedback
+* Users expressed enjoyment and engagement with the game concept.
+* Some users found the idea and its goal to be clear and achievable.
+* Positive responses were received regarding certain features and functionalities.
+
+## Areas for Improvement
+* `Usability`: Users encountered difficulties with navigation, such as understanding how to turn the camera and follow the route.
+* `Clarity`: Issues arose with the visibility of certain elements, such as the red line guiding the route and the functionality of interactive elements like photo-taking.
+* `Functionality`: Users reported instances of crashes and technical glitches, impacting their overall experience.
+* `Scope`: Some suggestions, while valuable, were deemed outside the scope of the current project's timeframe.
+
+## Next Steps
+* Address usability issues by enhancing clarity and providing better guidance on navigation and interaction.
+* Investigate and resolve technical issues to ensure a smoother user experience and minimize crashes.
+* Consider implementing some user suggestions for future iterations, prioritizing those that align with the project's goals and constraints.
+
+
+Overall, the user testing process provided valuable insights that will inform the refinement and development of the game, with the ultimate goal of delivering a more engaging and seamless experience for players.
