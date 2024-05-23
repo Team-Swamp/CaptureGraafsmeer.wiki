@@ -1,3 +1,5 @@
+* [How do we test?](#how-do-we-test?)
+  * [Imported stuff](#imported-stuff)
 * [User test 1](#user-1)
 * [User test 2](#user-2)
 * [Result](#result)
@@ -10,7 +12,7 @@ We will go to the Watergraafsmeer and usertest there in person with some or all 
 
 Then we will upload the video unlisted on YouTube. This will make it easier to show on this page what the feedback is/was. We are going to timestamp it and explain what we do with the feedback.
 
-#### Imported stuff
+## Imported stuff
 1. The usertesting is in Dutch because our team, the testers, and clients are Dutch or living in the Netherlands.
 2. The usertesting is in the Dutch capital, so the audio is not great.
 3. There is no face cam or filming of the users, because the game takes over the camera permisson in the game.
