@@ -1,4 +1,4 @@
-* [How do we test?](#how-do-we-test?)
+* [How do we test?](#how-do-we-test)
   * [Imported stuff](#imported-stuff)
 * [User test 1](#user-1)
 * [User test 2](#user-2)
