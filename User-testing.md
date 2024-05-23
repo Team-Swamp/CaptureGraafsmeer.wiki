@@ -22,8 +22,13 @@ Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
   * To address this confusion, we will add a section to the introduction that clearly explains how to turn the camera using your finger.
 * ["Ja, leuk"](https://youtu.be/30PXdLK1DEQ?si=i3QRZP-kklU6Bm-V&t=154) The user found the idea enjoyable.
   * No action taken, it's positive feedback.
-* ["No"](https://youtu.be/30PXdLK1DEQ?si=ooyUlnM2i0tprvdT&t=283) After reading about the first point of intress on the route, the user did not learn a lot about it.
-  * This was his own choice and there will be no action taken.
+* ["Nee."](https://youtu.be/30PXdLK1DEQ?si=ooyUlnM2i0tprvdT&t=283) After reading about the first point of interest on the route, the user felt they did not learn much.
+  * This outcome was due to the user's own choice. There will be no action taken.
+* ["Het uitzoomen van de camera is wel irritant."](https://youtu.be/30PXdLK1DEQ?si=CqcFeRfTU8ATCaT8&t=337) The user found zooming out with the camera to be irritating.
+  * This issue will be addressed by implementing the same solution described in the first feedback action above, which involves adding a section to the introduction explaining how to operate the camera.
+* [Lisa: "Is het nog steeds duidelijk welke kant je op moet?"](https://youtu.be/30PXdLK1DEQ?si=1_QfqlD1Sx-ee0lt&t=409) Lisa asked the user if the route following is still clear. The user said yes, doesn't mind it's a little bit inaccurate.
+  * No action taken, it's positive feedback.
+* [lijn loesoe](https://youtu.be/30PXdLK1DEQ?si=J_beX9xh4xgMJBZm&t=457)
 
 
 
