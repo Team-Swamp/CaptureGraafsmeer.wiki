@@ -1,7 +1,5 @@
 * [User test 1](#user-1)
 * [User test 2](#user-2)
-* [User test 3](#user-3)
-* [User test 4](#user-4)
 * [Result](#result)
 
 # How do we test?
@@ -18,15 +16,21 @@ Then we will upload the video unlisted on YouTube. This will make it easier to s
 # Tests
 ## User 1
 >video link here with text
+Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
+
+* ["Oh, je moet draaien met je vinger?"](https://youtu.be/30PXdLK1DEQ?si=l6rs096E023gGFve&t=50) The user was confused about how to turn the camera. They thought that rotating the phone would automatically rotate the camera, but instead, they needed to use their finger to do so.
+  * To address this confusion, we will add a section to the introduction that clearly explains how to turn the camera using your finger.
+* ["Ja, leuk"](https://youtu.be/30PXdLK1DEQ?si=i3QRZP-kklU6Bm-V&t=154) The user found the idea enjoyable.
+  * No action taken, it's positive feedback.
+* ["No"](https://youtu.be/30PXdLK1DEQ?si=ooyUlnM2i0tprvdT&t=283) After reading about the first point of intress on the route, the user did not learn a lot about it.
+  * This was his own choice and there will be no action taken.
+
+
+
 
 ## User 2
 >video link here with text
-
-## User 3
->video link here with text
-
-## User 4
->video link here with text
+Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 
 # Result
 The game can be better.
