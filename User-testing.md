@@ -29,9 +29,18 @@ Full user test [footage](https://www.youtube.com/watch?v=30PXdLK1DEQ)!
 * [Lisa: "Is het nog steeds duidelijk welke kant je op moet?"](https://youtu.be/30PXdLK1DEQ?si=1_QfqlD1Sx-ee0lt&t=409) Lisa asked the user if the route following is still clear. The user said yes, doesn't mind it's a little bit inaccurate.
   * No action taken, it's positive feedback.
 * [lijn loesoe](https://youtu.be/30PXdLK1DEQ?si=J_beX9xh4xgMJBZm&t=457)
-
-
-
+* ["Waar eindige we waaneer we klaar zijn?"](https://youtu.be/30PXdLK1DEQ?si=peNuRcmrjqlx-98N&t=672) The user asked where the end of the route is.
+  * This will be addressed by adding a bird's eye view of the area with the entire route highlighted to the introduction.
+* [Bas: "Ding staat verkeerd"](https://youtu.be/30PXdLK1DEQ?si=ZauMNNeubM4211C7&t=1355) Bas discovered that the "Battle of Watergraafsmeer" was not marked at the correct location.
+  * This will be corrected by placing the "Battle of Watergraafsmeer" at the accurate location.
+* [Bas: "Ik heb de collider verkeerd gezet."](https://youtu.be/30PXdLK1DEQ?si=5M1jx50c6wtn5KXq&t=1451) Bas placed the collider for the Frankendael Gate incorrectly.
+  * Bas will fix this by placing the collider correctly on the gate.
+* ["Wat is een Capturegraafsmeer?"](https://youtu.be/30PXdLK1DEQ?si=n5JHYyZW4y8AL64Z&t=1528) The user did not know the name of the game/application.
+  * This will be resolved by adding a new first introduction page that includes a welcome message with the name of the game/application, its purpose, and information about who made it.
+* ["Lopen"](https://youtu.be/30PXdLK1DEQ?si=UItc95tAjjoBwg3V&t=1565) When asked what was not fun about the game, the user mentioned the walking.
+  * No action will be taken as walking is an essential aspect of the game.
+["Wat meer gebouwtjes er bij."](https://www.youtube.com/watch?v=30PXdLK1DEQ) When asked what he would add if he could, the user suggested adding more points of interest.
+  * This will be fixed. This was a test version of the game, it was on porous limited.
 
 ## User 2
 >video link here with text
