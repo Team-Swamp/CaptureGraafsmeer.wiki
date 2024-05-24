@@ -12,7 +12,8 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 - [Photo taking](#photo-taking) - Bas
 - [Object Interaction Ray](#object-Interaction-Ray) - Martijn
 - [Photobook](#photobook) - Bas
-- [Route highlighter ](#Route-Highlighter)- William
+- [Route highlighter ](#route-highlighter)- William
+- [Save system](#save-system) - Bas
 - [Scene switcher](#scene-switcher) - Bas
 - [Timer](#timer) - Bas
 - [Vector extensions](#vector-extensions) - Bas
@@ -449,6 +450,12 @@ Also take a look at [photo taking](#photo-taking), here you can see how photos a
 - [Page.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/PhotoBook/Page.cs) - The pages that has a photo and information
 - [PhotoInteractable.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/PhoneCamera/PhotoInteractable.cs) - The clickable object to make photo's of
 - [PhotoData.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/ScriptableObjects/PhotoData.cs) - Data for the photos
+
+# Save system
+This is a simple save system to track your progress along the route. It allows you to close the game and resume later, even if you need to use your phone for something else.
+
+## Source
+The [Saver](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3.2/Assets/Scripts/Framework/SaveLoadSystem/Saver.cs) script.
 
 # Scene switcher
 
