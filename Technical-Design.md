@@ -24,6 +24,17 @@ Our geolocation system performs flawlessly on its own. However, when we integrat
 
 More text here!
 
+<details>
+  <summary>Map with curvature</summary>
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Winkel_triple_projection_SW.jpg" alt="wrong map" height="400"/>
+</details>
+<details>
+  <summary>Map without curvature</summary>
+
+  <img src="https://cdn.britannica.com/37/245037-050-79129D52/world-map-continents-oceans.jpg" alt="wrong map" height="400"/>
+</details>
+
 # Photobook
 > Writen by Bas
 
