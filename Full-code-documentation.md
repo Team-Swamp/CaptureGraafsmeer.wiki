@@ -533,13 +533,13 @@ This is a statemachine created for the User Interface which allows for easy and 
 
 | Methods | Return | Description |
 | --- | --- | --- |
-| `+StateChange()` | `Void` | This changes the state through a unity event to a specific state given by an object |
+| + `StateChange()` | `Void` | This changes the state through a unity event to a specific state given by an object |
 
 ### UIStateManager
 
 | Methods | Return | Description |
 | --- | --- | --- |
-| `+SwitchState()` | `Void` | This is a function with a switchcase which allows the script to prevent switching from certain states, and controls what happens during the states. |
+| + `SwitchState()` | `Void` | This is a function with a switchcase which allows the script to prevent switching from certain states, and controls what happens during the states. |
 
 <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70636740/ee8d320e-2803-435a-86a5-1e3729a9f3fd" alt="drawing" height="400"/>
 
