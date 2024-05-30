@@ -66,6 +66,7 @@ Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 
 1. ["Het is de enigste knop, daar moet het wel in zitten"](https://youtu.be/Zdq3RH9BGj4?si=qe0s-m9Sq5tiYkj-&t=83) When asked if it was clear where the photo would end up, the user mentioned that since it's the only button on the screen, it should be obvious.
     * Enhance clarity by either flashing the button or including a mention of it in the introduction.
+    * Here is the [userstorie on trello](https://trello.com/c/17aIfRYu/175-us-39-als-speler-wil-ik-graag-meer-duidelijkheid-hebben-wanneer-ik-voor-het-eerst-een-foto-heb-gemaakt-zodat-ik-weet-waar-mijn-f).
 
 2. ["Wanner ik een foto heb gemaakt kan ik nog op het gebouw drukken."](https://youtu.be/Zdq3RH9BGj4?si=QoessOv2tLRMZ47E&t=141) The user mentioned that after taking a photo, they could still click on the building and retake the photo, which was irritating because they were moving the camera.
     * Implement a solution where users are allowed only one attempt to take a photo, preventing further interaction with the building after the first photo is taken.
@@ -76,15 +77,18 @@ Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 
 4. ["Oh, mijn lijn is nu weg."](https://youtu.be/Zdq3RH9BGj4?si=ot1GmY6VlOMoItNY&t=336) The user got confused because the red line they were following suddenly disappeared.
     * This is a critical issue that needs to be addressed. If not fixed, users won't be able to follow the route. Implement measures to ensure that the red line remains visible throughout the entire route without unexpected disappearance.
+    * Here is the [userstorie on trello](https://trello.com/c/SmEFIHbh/169-us-36-als-speler-wil-ik-graag-altijd-de-route-kunnen-zien-zodat-ik-presiec-weet-waar-ik-naartoe-moet-lopen).
     * In this [pull request](https://github.com/Team-Swamp/CaptureGraafsmeer/pull/71) the fix has been added.
 
 5. ["Is dit een gepolijste of een grove versie?"](https://youtu.be/Zdq3RH9BGj4?si=e2zUnijIRfFb24I5&t=400) The user asked if this was a polished or rough version of the game.
     * Clarify that this is a user test version and not the final version of the game.
 
 6. ["Je kan niet inzoomen voor de foto."](https://youtu.be/Zdq3RH9BGj4?si=f8vmN6dGqjYJBXAj&t=459) The user was disappointed to discover that they could not zoom in when taking a photo.
+    * Here is the [userstorie on trello](https://trello.com/c/WJwoOxEz/172-us-38-als-speler-zou-ik-graag-tijdens-het-foto-maken-willen-kunnen-inzoomen-net-als-elke-andere-foto-app-zodat-ik-betere-fotos-k).
     * This is considered a small additional feature and will not be addressed.
 
 7. ["Misschien een idee om overige foto's te kunnen maken."](https://youtu.be/Zdq3RH9BGj4?si=wJKT6lzCG5oHABq2&t=876) The user suggests the idea of being able to take photos at any time.
+    * Here is the [userstorie on trello](https://trello.com/c/JRLJYotm/171-us-37-als-speler-wil-ik-graag-op-elke-moment-dat-ik-wil-een-foto-kunnen-maken-zodat-ik-niet-gedineerde-dingen-kan-fotograferen).
     * While this idea would be enjoyable, it falls outside the scope of the project's current timeframe and will not be implemented.
 
 8. ["De fotoboek werkt op het moment niet goed."](https://youtu.be/Zdq3RH9BGj4?si=ePepl7k7dtQRgnAR&t=1104) The user was trying to flip through the pages of the photo book but couldn't get it to work. They were swiping on the page to flip it.
