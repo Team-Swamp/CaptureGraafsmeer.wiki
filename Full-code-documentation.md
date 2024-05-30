@@ -551,6 +551,10 @@ If you want to see how it works
   
 - [UIStateManager.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/fdb2c9f570ab904e9f20da01c68d65d3986a494d/Assets/Scripts/UI/Canvas/StateMachine/UIStateManager.cs)
 
+- [UIState.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Enums/UIState.cs)
+
+- [StateChange.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/StateMachine/StateChange.cs)
+
 # Vector extensions
 
 Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionality for various operations.
