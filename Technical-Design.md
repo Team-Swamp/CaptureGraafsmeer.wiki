@@ -17,6 +17,13 @@ This methodology ensures an accurate navigation experience for users exploring A
 
 <img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" height="400"/>
 
+## Map issue
+Our geolocation system performs flawlessly on its own. However, when we integrate our map, an issue arises: the map fails to account for the Earth's curvature. Consequently, the locations are not accurately represented. Refer to the image below for a visual illustration.
+
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/fbfaec73-5479-476a-a146-121fafcede7d" alt="wrong map" height="400"/>
+
+More text here!
+
 # Photobook
 > Writen by Bas
 
