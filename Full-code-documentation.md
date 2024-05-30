@@ -16,6 +16,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 - [Save system](#save-system) - Bas
 - [Scene switcher](#scene-switcher) - Bas
 - [Timer](#timer) - Bas
+- [UI Statemachine](#ui-statemachine) - William
 - [Vector extensions](#vector-extensions) - Bas
 
 # Animation Controller
@@ -519,6 +520,36 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 ## Source
 
 You want to see how it works [Timer.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/Timer.cs), there is also a custom [editor script](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Editor/TimerEditor.cs) for it.
+
+# UI Statemachine
+
+This is a statemachine created for the User Interface which allows for easy and efficient switching between the UI elements without causing errors.
+
+> Written by William
+
+## Usage
+
+### UIStateCaller
+
+| Methods | Return | Description |
+| --- | --- | --- |
+| `+StateChange()` | `Void` | This changes the state through a unity event to a specific state given by an object |
+
+### UIStateManager
+
+| Methods | Return | Description |
+| --- | --- | --- |
+| `+SwitchState()` | `Void` | This is a function with a switchcase which allows the script to prevent switching from certain states, and controls what happens during the states. |
+
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70636740/ee8d320e-2803-435a-86a5-1e3729a9f3fd" alt="drawing" height="400"/>
+
+## Source
+
+If you want to see how it works
+
+- [UIStateCaller.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/fdb2c9f570ab904e9f20da01c68d65d3986a494d/Assets/Scripts/UI/Canvas/StateMachine/UIStateCaller.cs)
+  
+- [UIStateManager.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/fdb2c9f570ab904e9f20da01c68d65d3986a494d/Assets/Scripts/UI/Canvas/StateMachine/UIStateManager.cs)
 
 # Vector extensions
 
