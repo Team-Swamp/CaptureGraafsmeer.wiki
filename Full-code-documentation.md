@@ -137,14 +137,14 @@ This is a static class that improve the usage of enum with custom attributes.
 
 ### Static class
 
-[EnumExtensions.cs](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Extensions/EnumExtensions.cs)
+[EnumExtensions.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Extensions/EnumExtensions.cs)
 
 ### Attributes
 
-1. [CharValue](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/CharValue.cs)
-2. [StringValue](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/StringValue.cs)
-3. [Vector2Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
-4. [Vector3Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
+1. [CharValue](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/CharValue.cs)
+2. [StringValue](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/StringValue.cs)
+3. [Vector2Value](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
+4. [Vector3Value](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
 
 # Route Highlighter
 
@@ -318,8 +318,8 @@ The Object Interaction Ray is a versatile tool designed to enhance gameplay acro
 
 ## Source
 
-- [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Player/Input%20Parser/InputParser.cs)
-- [Interactable Object](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
+- [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Player/NewInput/InputParser.cs)
+- [Interactable Object](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
 
 # Photobook
 
