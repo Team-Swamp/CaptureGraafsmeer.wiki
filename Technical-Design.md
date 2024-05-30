@@ -38,7 +38,7 @@ Below are two images that highlight the differences between our system and the m
 </details>
 
 ### The fix
-We tried multiple methods to resolve this issue. First, we attempted various calculations for converting latitude and longitude into meters without accounting for the Earth's curvature. This didn't work because flattening a sphere is impossible. Next, we considered scaling the positions by placing the coordinates as usual and then adjusting them with a scaling factor to fit the map visually. However, this approach failed because everything became incorrect when the player moved between points.
+We tried multiple methods to resolve this issue. First, we attempted [various calculations for converting latitude and longitude into meters](https://github.com/Team-Swamp/CaptureGraafsmeer/pull/58) without accounting for the Earth's curvature. This didn't work because flattening a sphere is impossible. Next, we considered scaling the positions by placing the coordinates as usual and then adjusting them with a scaling factor to fit the map visually. However, this approach failed because everything became incorrect when the player moved between points.
 
 Ultimately, we fixed the issue by manually placing every object and importing some crosswalks, then redrawing the map. This ensures that the points, the route, and the player are always accurately represented on the map.
 
