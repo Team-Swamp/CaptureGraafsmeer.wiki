@@ -115,20 +115,22 @@ This is a static class that improve the usage of enum with custom attributes.
 
 <details>
   <summary>Vector3 use case</summary>
+  
+  <p>Vector 3 attributes</p>
 
-<p>Vector 3 attributes</p>
+  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/052f84d0-f279-41da-afa6-082024da90d4)<br>
+  <p>Enum with Vector3</p>
 
-<br>
- <p>Enum with Vector3</p>
+  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/2e16891d-bc5f-419e-9c76-a5b76c15f622)<br>
+  <p>Using the enums Vector3</p>
 
-<br>
- <p>Using the enums Vector3</p>
-
+  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/99e0b943-8f86-4ae7-be37-54e3c1a74158)
 </details>
 
 <details>
   <summary>GetRandomEnumValue use case</summary>
-
+  
+  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/f9b569e6-b33a-45a2-bccb-c7dd38cdf095)
 </details>
 
 ## Source
@@ -312,10 +314,7 @@ The Object Interaction Ray is a versatile tool designed to enhance gameplay acro
 | --- | --- |
 | `onInteract` | The event that triggers when the ray from Interact collides with this object. |
 
-<details>
-  <summary>Interaction Ray Preview</summary>
-
-</details>
+![InteractRaygif](https://github.com/Team-Swamp/IceBites/assets/70641223/2c7f4aac-3282-4ef1-930b-981683a2d5b6)
 
 ## Source
 
@@ -512,7 +511,9 @@ A easy to use timer class. With multiple events that can be used. There is an ed
 
 <details>
   <summary>Timer class Unity inspector</summary>
-
+  
+  ![image](https://github.com/Team-Swamp/IceBites/assets/70578065/5731afc7-c8e0-439f-ab91-4bfe691c0f0f)
+  ![image](https://github.com/Team-Swamp/IceBites/assets/70578065/7cf18728-7e18-4d26-99f2-fec861d51c29)
 </details>
 
 ## Source
