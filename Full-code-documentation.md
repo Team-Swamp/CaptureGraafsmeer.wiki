@@ -184,7 +184,7 @@ This methodology ensures an accurate navigation experience for users exploring A
 
 > Written by Bas
 
-> Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#geo-location).
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" height="400"/>
 
 ## Usage
 
@@ -206,7 +206,14 @@ See here all the used classes fully:
 - [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
 
 # Introduction
+> Writen by Bas
+
+> Art by Taquila
+
 The client asked if we could add an introdution to the game, so we made a simple introduction. It's a panel with mulitple pages there you can go through, there is a photo and some text in each. It will also show when playing for the first time. It can be closed, only when having seen the last page.
+
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/4446e7c8-74f2-4f2f-987f-6d96a22ae396" alt="drawing" height="400"/>
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/54e647ff-30f3-4053-a236-82492d735faa" alt="drawing" height="400"/>
 
 ## Usage
 
@@ -220,8 +227,6 @@ The client asked if we could add an introdution to the game, so we made a simple
 | # `SetCurrentItem(bool)` | `void` | Set the current item to display. Plus changes pagination dots colors. |
 | - `InitPaginationDots()` | `void` | Initialize the pagination dots of the introduction pop-up |
 | - `Activate()` | `void` | Activete the pop-up with a delay |
-
-<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/54e647ff-30f3-4053-a236-82492d735faa" alt="drawing" width="200"/>
 
 ## Source
 - [IntroductionPopup.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/Introduction/IntroductionPopup.cs)
@@ -323,7 +328,10 @@ To learn about Amsterdam-Oost you have a photobook. In here there are missing ph
 
 > Written by Bas
 
-> Also it's on the [technical design page](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Technical-Design#photobook).
+> Art by Taquila
+
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/3c73d482-8839-40c6-bd9b-5d5064e53519" alt="drawing" height="400"/>
+<img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/30b1aa98-d304-4c75-9692-a4d0ed8196c3" alt="drawing" height="400"/>
 
 ## Usage
 
