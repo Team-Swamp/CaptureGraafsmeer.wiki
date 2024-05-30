@@ -29,12 +29,12 @@ Below are two images that highlight the differences between our system and the m
 <details>
   <summary>Map with curvature</summary>
 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Winkel_triple_projection_SW.jpg" alt="wrong map" height="400"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Winkel_triple_projection_SW.jpg" alt="wrong map" height="300"/>
 </details>
 <details>
   <summary>Map without curvature</summary>
 
-  <img src="https://cdn.britannica.com/37/245037-050-79129D52/world-map-continents-oceans.jpg" alt="wrong map" height="400"/>
+  <img src="https://cdn.britannica.com/37/245037-050-79129D52/world-map-continents-oceans.jpg" alt="wrong map" height="300"/>
 </details>
 
 ### The fix
@@ -45,8 +45,8 @@ Ultimately, we fixed the issue by manually placing every object and importing so
 <details>
   <summary>New map in the making</summary>
 
-  <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/68ce719b-afb9-49f4-8d30-7df174b0a263" alt="ProgressNewMap" height="400"/>
-  <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/cabc967b-0ee7-4d2a-953b-31960bcc3ba1" alt="RouteNewMap" height="400"/>
+  <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/68ce719b-afb9-49f4-8d30-7df174b0a263" alt="ProgressNewMap" height="300"/>
+  <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/cabc967b-0ee7-4d2a-953b-31960bcc3ba1" alt="RouteNewMap" height="300"/>
 </details>
 
 <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/7e03efd3-c91f-439a-a778-2ce5ac0516ef" alt="NewMap" height="400"/>
