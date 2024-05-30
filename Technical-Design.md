@@ -2,6 +2,8 @@ We are making a geo location based route walker, with interactable object where 
 
 List of big features:
 * [Geo location](#geo-location)
+  * [Map issue](#map-issue)
+  * [The fix](#the-fix)
 * [Photobook](#photobook)
 * [Introduction](#introduction)
 * [Save & load system](#save-and-load-system)
@@ -22,7 +24,7 @@ Our geolocation system performs flawlessly on its own. However, when we integrat
 
 <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/fbfaec73-5479-476a-a146-121fafcede7d" alt="wrong map" height="400"/>
 
-More text here!
+Below are two images that highlight the differences between our system and the map. The system aligns with the first image, while the map aligns with the second.
 
 <details>
   <summary>Map with curvature</summary>
@@ -34,6 +36,20 @@ More text here!
 
   <img src="https://cdn.britannica.com/37/245037-050-79129D52/world-map-continents-oceans.jpg" alt="wrong map" height="400"/>
 </details>
+
+### The fix
+We tried multiple methods to resolve this issue. First, we attempted various calculations for converting latitude and longitude into meters without accounting for the Earth's curvature. This didn't work because flattening a sphere is impossible. Next, we considered scaling the positions by placing the coordinates as usual and then adjusting them with a scaling factor to fit the map visually. However, this approach failed because everything became incorrect when the player moved between points.
+
+Ultimately, we fixed the issue by manually placing every object and importing some crosswalks, then redrawing the map. This ensures that the points, the route, and the player are always accurately represented on the map.
+
+<details>
+  <summary>New map in the making</summary>
+
+  <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/68ce719b-afb9-49f4-8d30-7df174b0a263" alt="ProgressNewMap" width="10%"/>
+  <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/cabc967b-0ee7-4d2a-953b-31960bcc3ba1" alt="RouteNewMap" width="10%"/>
+</details>
+
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/7e03efd3-c91f-439a-a778-2ce5ac0516ef" alt="NewMap" height="400"/>
 
 # Photobook
 > Writen by Bas
