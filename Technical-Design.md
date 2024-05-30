@@ -4,6 +4,8 @@ List of big features:
 * [Geo location](#geo-location)
 * [Photobook](#photobook)
 * [Introduction](#introduction)
+* [Save & load system](#save-and-load-system)
+* [UI statemachine](#ui-statemachine)
 * [Full documentation](https://github.com/Team-Swamp/Codename-BDLMTW/wiki/Full-code-documentation)
 
 # Geo location
@@ -34,3 +36,13 @@ The client asked if we could add an introdution to the game, so we made a simple
 
 <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/4446e7c8-74f2-4f2f-987f-6d96a22ae396" alt="drawing" height="400"/>
 <img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/54e647ff-30f3-4053-a236-82492d735faa" alt="drawing" height="400"/>
+
+# Save and load system
+> Written by Martijn
+
+Text
+
+# UI Statemachine
+> Written by William
+
+Text
