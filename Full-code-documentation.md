@@ -76,7 +76,7 @@ The camera panel is a screen put in between the interaction of a point of intere
 
 To make the performance better we have of the game we will enable & disable objects if there in the camera view or not. We do this with 2 kinds of culling: [Frustum Culling](#frustumculling) & [Occlusion culling](#occlusion-culling)
 
-![Culling](https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/6c151bb5-733c-4620-9b7c-e8eb73b2bf6f)
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/6c151bb5-733c-4620-9b7c-e8eb73b2bf6f" width="150%">
 
 ### Frustum culling
 
