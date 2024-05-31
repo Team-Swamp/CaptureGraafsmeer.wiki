@@ -15,6 +15,8 @@ We developed a `location-based augmented reality` mobile game for Android, focus
 
 We decided to omit the smaller 3D models that solely provide information, that is mentiond in [the idea](#the-idea) at the end. This change enhances the experience, as the engaging and informative route through Watergraafsmeer offers ample opportunities for discovery and learning without the need for additional elements.
 
+Here is a [gameplay video](https://www.youtube.com/watch?v=tSfMB9JWZ2Q) of the game/application.
+
 # Game loop
 ```mermaid
 graph TD
