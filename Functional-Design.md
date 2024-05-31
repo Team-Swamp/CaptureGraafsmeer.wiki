@@ -14,3 +14,20 @@ When you are at a point of interest you can click on a 3D model and take a photo
 We developed a `location-based augmented reality` mobile game for Android, focusing on exploring the Watergraafsmeer area in Amsterdam-Oost. This serious game combines learning and exploration. As players navigate the area, they use the digital photo book to identify points of interest and take photos to complete their collection. Each captured photo unlocks detailed information about the corresponding site, enriching the player's understanding of the area. Without these photos, the information remains inaccessible, encouraging thorough exploration and interaction with the environment.
 
 We decided to omit the smaller 3D models that solely provide information, that is mentiond in [the idea](#the-idea) at the end. This change enhances the experience, as the engaging and informative route through Watergraafsmeer offers ample opportunities for discovery and learning without the need for additional elements.
+
+# Game loop
+```mermaid
+graph TD
+    Start[Start Game] -->|Initialize| Init[Initialize Game State]
+    Init --> MainLoop
+    MainLoop -->|The route has been walked and completed| End[End Game, with confetti]
+    MainLoop[Game Loop] -->|Check Input| GetPlayerLocation{Get player location}
+    GetPlayerLocation--> ProcessInput[Process Location]
+    ProcessInput --> UpdateState[Update Game State]
+    UpdateState --> Decision{Close by a point of interest?}
+    Decision -->|Yes| YesPath[Take a photo if it.]
+    YesPath --> |Check photo in photobook|Photobook[Photobook]
+    Photobook --> MainLoop
+    Decision -->|No| NoPath[Execute No Action]
+    NoPath --> MainLoop
+```
