@@ -76,6 +76,8 @@ The camera panel is a screen put in between the interaction of a point of intere
 
 To make the performance better we have of the game we will enable & disable objects if there in the camera view or not. We do this with 2 kinds of culling: [Frustum Culling](#frustumculling) & [Occlusion culling](#occlusion-culling)
 
+![Culling](https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/6c151bb5-733c-4620-9b7c-e8eb73b2bf6f)
+
 ### Frustum culling
 
 Frustum culling is a technique used in computer graphics to increase rendering performance by eliminating objects that fall outside of the camera's view frustum, which is essentially the pyramid-shaped region in front of the camera. This process ensures that only objects within the camera's field of view are considered for rendering, reducing unnecessary calculations for objects that are not visible to the player.
