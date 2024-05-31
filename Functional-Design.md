@@ -28,6 +28,5 @@ graph TD
     Decision -->|Yes| YesPath[Take a photo if it.]
     YesPath --> |Check photo in photobook|Photobook[Photobook]
     Photobook --> MainLoop
-    Decision -->|No| NoPath[Execute No Action]
-    NoPath --> MainLoop
+    Decision -->|No| MainLoop
 ```
