@@ -552,11 +552,8 @@ This is a statemachine created for the User Interface which allows for easy and 
 If you want to see how it works
 
 - [UIStateCaller.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/fdb2c9f570ab904e9f20da01c68d65d3986a494d/Assets/Scripts/UI/Canvas/StateMachine/UIStateCaller.cs)
-  
 - [UIStateManager.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/fdb2c9f570ab904e9f20da01c68d65d3986a494d/Assets/Scripts/UI/Canvas/StateMachine/UIStateManager.cs)
-
 - [UIState.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Enums/UIState.cs)
-
 - [StateChange.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/StateMachine/StateChange.cs)
 
 # Vector extensions
