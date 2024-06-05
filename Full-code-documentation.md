@@ -153,6 +153,8 @@ This is a static class that improve the usage of enum with custom attributes.
 
 The Route Highlighter is a simple system that draws a line between all the points in a list. The lines will indicate the route that you need to walk, and will update accordingly.
 
+- GIF moet nog worden toegevoegt.
+
 ## Usage
 
 ### Flowchart
@@ -165,10 +167,6 @@ graph TD;
     RemovePreviousLine --> |if LastWaypoint | Done
     RemovePreviousLine --> |if not LastWaypoint | RedrawLines 
 ```
-
-### Visual
-
-- GIF moet nog worden toegevoegt.
 
 ## Settings
 
