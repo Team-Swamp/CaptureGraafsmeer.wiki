@@ -2,22 +2,28 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 
 > Some feature were made during our practice exam [IceBites](https://github.com/Team-Swamp/IceBites).
 
+- [Animated buttons](#animated-buttons) - Bas
 - [Animation Controller](#animation-Controller) - William
 - [Camera panel](#camera-panel) - Martijn
-- [Culling](#culling) - Bas & William
+- [Culling](#culling) - Bas (& William with zooming)
 - [Enum extensions](#enum-extensions) - Bas
+- [Flashingbuttons](#flashing-buttons) - Bas
 - [Geo location](#geo-location) - Bas
 - [Introduction](#introduction) - Bas
 - [Menu's](#menu's) - William
 - [Photo taking](#photo-taking) - Bas
 - [Object Interaction Ray](#object-Interaction-Ray) - Martijn
 - [Photobook](#photobook) - Bas
-- [Route highlighter ](#route-highlighter)- William
+- [Route highlighter ](#route-highlighter) - William
+- [Route color](#route-color) - Martijn
 - [Save system](#save-system) - Bas
 - [Scene switcher](#scene-switcher) - Bas
 - [Timer](#timer) - Bas
 - [UI Statemachine](#ui-statemachine) - William
 - [Vector extensions](#vector-extensions) - Bas
+
+# Animated buttons
+Vroom
 
 # Animation Controller
 
@@ -149,11 +155,13 @@ This is a static class that improve the usage of enum with custom attributes.
 3. [Vector2Value](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
 4. [Vector3Value](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
 
+# Flashing buttons
+Give me attention
+
 # Route Highlighter
 
 The Route Highlighter is a simple system that draws a line between all the points in a list. The lines will indicate the route that you need to walk, and will update accordingly.
 <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70636740/d4f098dd-121c-4d32-9ac0-10fe8da00f34" alt="Route Highlighter" height="400"/>
-
 
 ## Usage
 
@@ -178,6 +186,9 @@ graph TD;
 ## Source
 
 [Route Highlighter](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/RouteHighlighter.cs)
+
+# Route color
+Line is not red now.
 
 # Geo location
 
