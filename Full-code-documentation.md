@@ -152,8 +152,8 @@ This is a static class that improve the usage of enum with custom attributes.
 # Route Highlighter
 
 The Route Highlighter is a simple system that draws a line between all the points in a list. The lines will indicate the route that you need to walk, and will update accordingly.
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70636740/d4f098dd-121c-4d32-9ac0-10fe8da00f34" alt="Route Highlighter" height="400"/>
 
-- GIF moet nog worden toegevoegt.
 
 ## Usage
 
