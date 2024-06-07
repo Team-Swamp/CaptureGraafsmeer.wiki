@@ -99,6 +99,7 @@ Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 
 9. ["Volgens mij is het aan het chrashen?"](https://youtu.be/Zdq3RH9BGj4?si=93Ujc8jXg4HlZk-r&t=1252) The user mentioned that the game crashed.
     * Although the game worked fine after restarting, it's crucial to investigate why the crash occurred and address any underlying issues to prevent future occurrences.
+    * This problem may have been fixed in this [pull request](https://github.com/Team-Swamp/CaptureGraafsmeer/pull/70). The problem is not easily recreated, so this might be still in the game.
 
 10. ["Doel einde is wel behaald."](https://youtu.be/Zdq3RH9BGj4?si=82u4Yw5fCraO9z5E&t=1344) When asked about their thoughts on the idea and its goal, the user stated that the goal has been achieved.
     * No action taken, it's positive feedback.
