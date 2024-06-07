@@ -5,13 +5,13 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 - [Animated buttons](#animated-buttons) - Bas
 - [Animation Controller](#animation-Controller) - William
 - [Camera panel](#camera-panel) - Martijn
-- [Culling](#culling) - Bas (& William with zooming)
+- [Culling](#culling) - Bas & William
 - [Enum extensions](#enum-extensions) - Bas
 - [Flashingbuttons](#flashing-buttons) - Bas
 - [Geo location](#geo-location) - Bas
 - [Introduction](#introduction) - Bas
 - [Menu's](#menu's) - William
-- [Photo taking](#photo-taking) - Bas
+- [Photo taking](#photo-taking) - Bas (& William with zooming)
 - [Object Interaction Ray](#object-Interaction-Ray) - Martijn
 - [Photobook](#photobook) - Bas
 - [Route highlighter ](#route-highlighter) - William
@@ -23,7 +23,21 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 - [Vector extensions](#vector-extensions) - Bas
 
 # Animated buttons
-Vroom
+> Written by Bas
+
+To navigate to the different user interface panels, there are some animated buttons inspired by the buttons of Pokémon Go. First, click on the Amsterdam logo to see some buttons fly out. Then, press one to display a panel, such as the introduction panel.
+
+-----------GIF
+
+## Usage
+| Methods | Return | Description |
+| --- | --- | --- |
+| + `ForceReset()` | `void` | Resets the button the to beginning state, without questions |
+| + `TogglePlacement()` | `void` | If the button is at the begin position it will move to the target position, otherwise in reverse. |
+| - `AnimateScale(Vector3)` | `IEnumerator ` | Move the buttons to it's given target location |
+
+## Source
+The [script for animated buttons](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/Buttons/AnimatedButton.cs).
 
 # Animation Controller
 
@@ -54,18 +68,19 @@ The script requires a component of the type Animator. Otherwise it will not func
 
 | Methods | Return | Description |
 | --- | --- | --- |
-| + `PlayAnimation(string animation)` | `void` | Play's an animation by activating the trigger given as a string |
-| - `IsValidAnimation(string animationName)` | `bool` | Checks if the animation trigger exists. |
+| + `PlayAnimation(string)` | `void` | Play's an animation by activating the trigger given as a string |
+| - `IsValidAnimation(string)` | `bool` | Checks if the animation trigger exists. |
 
 ## Source
 
 If u wish to take a closer look at the script [Animation Controller](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/Animation/AnimationController.cs).
 
 # Camera Panel
+> Written by Martijn
 
 The camera panel is a screen put in between the interaction of a point of interest and taking the photo.
 
-> Written by Martijn
+-----------GIF
 
 ## Usage
 
@@ -156,7 +171,21 @@ This is a static class that improve the usage of enum with custom attributes.
 4. [Vector3Value](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
 
 # Flashing buttons
+> Written by Bas
+
 Give me attention
+
+-----------GIF
+
+## Usage
+| Methods | Return | Description |
+| --- | --- | --- |
+| + `ActivateFlashing()` | `void` | Activate the flashing of the button |
+| + `DeactivateFlashing()` | `void` | Deactivate the flashing of the button |
+| - `Flashing()` | `IEnumerator ` | Coroutine that continuously flashes the button by interpolating its color between the startColor and flashedColor at a specified speed. |
+
+## Source
+The [script that flashes the buttons](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/Buttons/FlashingButton.cs).
 
 # Route Highlighter
 
@@ -285,7 +314,7 @@ If u wish to take a closer look at the scripts:
 
 # Photo taking
 
-A seamless photo taking system. This will be used for the interactable points of intress. These photo's will be used for the photo book.
+A seamless photo taking system, with a simple to understand zoom functionality. This will be used for the interactable points of intress. These photo's will be used for the photo book.
 
 | Full: | Short: |
 | ----- | ------ |
@@ -304,6 +333,7 @@ A seamless photo taking system. This will be used for the interactable points of
 | --- | --- | --- |
 | + `StartCamera()` | `void` | Will start the assign camera to play and will apply it to the live camera image |
 | + `TakePhoto()` | `void` | Captures the current frame and applies it to the photo image |
+| + `Zoom(float)` | `void` | Set the zoom amount of the camera |
 | - `FindCamera()` | `void` | Finds a available camera to make photos with, if there aren't any it will give an error |
 | - `CaptureFrame(WebCamTexture)` | `Texture2D ` | Returns a texture with this frame's camera texture |
 
