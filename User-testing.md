@@ -67,6 +67,7 @@ Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 1. ["Het is de enigste knop, daar moet het wel in zitten"](https://youtu.be/Zdq3RH9BGj4?si=qe0s-m9Sq5tiYkj-&t=83) When asked if it was clear where the photo would end up, the user mentioned that since it's the only button on the screen, it should be obvious.
     * Enhance clarity by either flashing the button or including a mention of it in the introduction.
     * Here is the [userstorie on trello](https://trello.com/c/17aIfRYu/175-us-39-als-speler-wil-ik-graag-meer-duidelijkheid-hebben-wanneer-ik-voor-het-eerst-een-foto-heb-gemaakt-zodat-ik-weet-waar-mijn-f).
+    * In this [pull request](https://github.com/Team-Swamp/CaptureGraafsmeer/pull/75) the fix has been added.
 
 2. ["Wanner ik een foto heb gemaakt kan ik nog op het gebouw drukken."](https://youtu.be/Zdq3RH9BGj4?si=QoessOv2tLRMZ47E&t=141) The user mentioned that after taking a photo, they could still click on the building and retake the photo, which was irritating because they were moving the camera.
     * Implement a solution where users are allowed only one attempt to take a photo, preventing further interaction with the building after the first photo is taken.
@@ -85,7 +86,8 @@ Full user test [footage](https://www.youtube.com/watch?v=Zdq3RH9BGj4)!
 
 6. ["Je kan niet inzoomen voor de foto."](https://youtu.be/Zdq3RH9BGj4?si=f8vmN6dGqjYJBXAj&t=459) The user was disappointed to discover that they could not zoom in when taking a photo.
     * Here is the [userstorie on trello](https://trello.com/c/WJwoOxEz/172-us-38-als-speler-zou-ik-graag-tijdens-het-foto-maken-willen-kunnen-inzoomen-net-als-elke-andere-foto-app-zodat-ik-betere-fotos-k).
-    * This is considered a small additional feature and will not be addressed.
+    * This is considered a small additional feature and will be addressed, if there is time left.
+    * In this [pull request](https://github.com/Team-Swamp/CaptureGraafsmeer/pull/76) the fix has been added.
 
 7. ["Misschien een idee om overige foto's te kunnen maken."](https://youtu.be/Zdq3RH9BGj4?si=wJKT6lzCG5oHABq2&t=876) The user suggests the idea of being able to take photos at any time.
     * Here is the [userstorie on trello](https://trello.com/c/JRLJYotm/171-us-37-als-speler-wil-ik-graag-op-elke-moment-dat-ik-wil-een-foto-kunnen-maken-zodat-ik-niet-gedineerde-dingen-kan-fotograferen).
