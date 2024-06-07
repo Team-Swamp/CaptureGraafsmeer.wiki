@@ -173,7 +173,7 @@ This is a static class that improve the usage of enum with custom attributes.
 # Flashing buttons
 > Written by Bas
 
-Give me attention
+After taking a photo, the main button and photobook button will start flashing to draw attention and guide users to view the photo. This ensures users easily locate the photo for viewing.
 
 -----------GIF
 
