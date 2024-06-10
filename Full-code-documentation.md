@@ -15,7 +15,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 - [Object Interaction Ray](#object-Interaction-Ray) - Martijn
 - [Photobook](#photobook) - Bas
 - [Route highlighter ](#route-highlighter) - William
-- [Route color](#route-color) - Martijn
+- [Route Line settings](#route-line-settings) - Martijn
 - [Save system](#save-system) - Bas
 - [Scene switcher](#scene-switcher) - Bas
 - [Timer](#timer) - Bas
