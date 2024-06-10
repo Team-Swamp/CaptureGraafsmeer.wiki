@@ -69,6 +69,8 @@ During the designing of the save and load system, there were multiple ways to st
 ## The solution
 The solution to this problem would be to implement a number. This number goes up every time the user reaches a waypoint. When the user reaches a waypoint it will also save that number as data in the PlayerPrefs. If the user would have to restart their app, the app would look at the number of waypoints reached, and consequently remove that many waypoints from the appropriate list. This also made it so the data wouldn't have to be translated every time it would be saved or loaded.
 
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70641223/85adb08a-32e3-4432-9540-dca00a04291e" alt="PlayerprefsSaving" height="500"/>
+
 
 # UI Statemachine
 
