@@ -261,12 +261,17 @@ This methodology ensures an accurate navigation experience for users exploring A
 
 ## Usage
 
-| GeoPositionText | Return | Description |
+| CoordinatesTransform| Return | Description |
 | --- | --- | --- |
+|  |  |  |
 | `UpdateLocation(Vector2 ?)` | `void` | Updates the location of the gameobject via the coordinates |
 | `ConvertToMeters(double, double)` | `(double, double)` | Converts latitude & longitude to meters |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
-| CoordinatesTransform | Return | Description |
+| GeoPositionText | Return | Description |
 | --- | --- | --- |
 | `SetText(float, float)` | `void` | Set the current position of the player in text |
 
@@ -275,6 +280,7 @@ This methodology ensures an accurate navigation experience for users exploring A
 See here all the used classes fully:
 
 - [CoordinatesTransform.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/CoordinatesTransform.cs)
+- [CoordinatesTransformType.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Enums/CoordinatesTransformType.cs)
 - [LocationPermission.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/LocationPermission.cs)
 - [GeoPositionText.cs](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/UI/Canvas/GeoPositionText.cs) - Debug script
 
