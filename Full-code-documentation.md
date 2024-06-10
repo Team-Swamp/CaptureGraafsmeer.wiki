@@ -255,6 +255,8 @@ We aim to provide precise real-time user location within the game. This is achie
 
 This methodology ensures an accurate navigation experience for users exploring Amsterdam-Oost within the game world.
 
+It will also behave diffrently depending on wich type it has. `STATIC` will update at the start of the game and never again. `PLAYER` will update over and over again with the players location. `STATIC_DEBUG` & `PLAYER_DEBUG` will update after some time with the given coordinates form the varible. 
+
 > Written by Bas
 
 <img src="https://github.com/Team-Swamp/Codename-BDLMTW/assets/70578065/2672c869-e23d-4f6f-9dd9-72d6e56be9fd" alt="drawing" height="400"/>
@@ -263,17 +265,15 @@ This methodology ensures an accurate navigation experience for users exploring A
 
 | CoordinatesTransform| Return | Description |
 | --- | --- | --- |
-|  |  |  |
-| `UpdateLocation(Vector2 ?)` | `void` | Updates the location of the gameobject via the coordinates |
-| `ConvertToMeters(double, double)` | `(double, double)` | Converts latitude & longitude to meters |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| + `SetCords(Vector2)` | `void` | Set the coordinates to a new value. |
+| - `UpdateLocation(Vector2 ?)` | `void` | Updates the location of the gameobject via the coordinates |
+| - `ConvertToMeters(double, double)` | `(double, double)` | Converts latitude & longitude to meters |
+| - `LerpPosition(Vector3)` | `IEnumerator ` | Lerps the position from point A to point B over time |
+| - `ShouldUpdateLocation()` | `void` | Allows the position to be updated again after a delay |
 
 | GeoPositionText | Return | Description |
 | --- | --- | --- |
-| `SetText(float, float)` | `void` | Set the current position of the player in text |
+| - `SetText(float, float)` | `void` | Set the current position of the player in text |
 
 ## Source
 
