@@ -232,13 +232,15 @@ The line width is changed by dragging the slider to the left or right. The minim
 
 | ColorPicker | Return | Description |
 | --- | --- | --- |
-| `+ ChangeColor(ColorChange)` | `void` | Changes the LineRenderer's line color to the selected color from the ColorChange script |
-| `- GetColor(RouteColors)` | `Color` | Gets a color depending on the RouteColors' Enum Index value from the colorList List |
+| + `ChangeColor(ColorChange)` | `void` | Changes the LineRenderer's line color to the selected color from the ColorChange script |
+| - `ChangeColor(int)` | `void` | Changes the LineRenderer's line color to the given color by index |
+| - `SetRouteColor(Color)` | `void` | Sets the linderrender's color that has been given |
+| - `GetColor(RouteColors)` | `Color` | Gets a color depending on the RouteColors' Enum Index value from the colors List |
 
 | RouteLineWidth | Return |  Description |
 | --- | --- | --- |
-| `+ ChangeWidth` | `void` | Divides the widthSlider's value by 2 and calls SetWidth() to change the Line Renderer's line width |
-| `- SetWidth(float)` | `void` | Changes the numerical value beneath the slider and sets the Line Renderer's line width |
+| + `ChangeWidth` | `void` | Divides the widthSlider's value by 2 and calls SetWidth() to change the Line Renderer's line width |
+| - `SetWidth(float)` | `void` | Changes the numerical value beneath the slider and sets the Line Renderer's line width |
 
 ## Source
 
@@ -535,7 +537,7 @@ Also take a look at [photo taking](#photo-taking), here you can see how photos a
 # Save system
 This is a simple save system to track your progress along the route. It allows you to close the game and resume later, even if you need to use your phone for something else.
 
-It also saves the setting from the [Route color](#route-color).
+It also saves the setting from the [route line](#route-line-settings).
 
 ## Source
 The [Saver](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3.2/Assets/Scripts/Framework/SaveLoadSystem/Saver.cs) script.
