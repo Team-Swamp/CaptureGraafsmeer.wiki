@@ -237,14 +237,15 @@ The line width is changed by dragging the slider to the left or right. The minim
 
 | RouteLineWidth | Return |  Description |
 | --- | --- | --- |
-| `+ ChangeWidth` | `void` | Changes the LineRenderer's line width depending on the changed value of the widthSlider |
+| `+ ChangeWidth` | `void` | Divides the widthSlider's value by 2 and calls SetWidth() to change the Line Renderer's line width |
+| `- SetWidth(float)` | `void` | Changes the numerical value beneath the slider and sets the Line Renderer's line width |
 
 ## Source
 
-- [ColorPicker.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/UI/Canvas/RouteLineSettings/ColorPicker.cs)
-- [ColorChange.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/UI/Canvas/RouteLineSettings/ColorChange.cs)
-- [RouteColors.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/Framework/Enums/RouteColors.cs)
-- [RouteLineWidth.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/UI/Canvas/RouteLineSettings/RouteLineWidth.cs)
+- [ColorPicker.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/RouteLineSettings/ColorPicker.cs)
+- [ColorChange.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/RouteLineSettings/ColorChange.cs)
+- [RouteColors.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/Framework/Enums/RouteColors.cs)
+- [RouteLineWidth.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/develop/Assets/Scripts/UI/Canvas/RouteLineSettings/RouteLineWidth.cs)
 
 # Geo location
 
