@@ -80,7 +80,8 @@ If u wish to take a closer look at the script [Animation Controller](https://git
 
 The camera panel is a screen put in between the interaction of a point of interest and taking the photo.
 
------------GIF
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70641223/8f40fd0a-1f4e-4424-90d8-a2dc48fecdf7" alt="camerapanel" height="400"/>
+
 
 ## Usage
 
@@ -223,6 +224,9 @@ The settings added by this feature were implemented to help the more visually im
 The color is changed by clicking on the colored button and applied to the Line Renderer's color value automatically. It sets both the starting and end color value to make sure the line is one color.
 
 The line width is changed by dragging the slider to the left or right. The minimal width is 0.5 so the user can't make the line invisible, as the line is an integral part of the app. When the value of the slider changes, the user can immediately see the current value of the line width. The line width is immediately changed when the slider moves.
+
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70641223/d4082bf8-fd0e-4db4-8ca6-c444c1e8beea" alt="RouteLineSettings" height="500">
+
 
 ## Usage
 
