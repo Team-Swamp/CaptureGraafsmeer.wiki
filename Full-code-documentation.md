@@ -216,8 +216,31 @@ graph TD;
 
 [Route Highlighter](https://github.com/Team-Swamp/Codename-BDLMTW/blob/develop/Assets/Scripts/Framework/GeoLocation/RouteHighlighter.cs)
 
-# Route color
-Line is not red now.
+# Route Line settings
+
+The settings added by this feature were implemented to help the more visually impaired users. They can also be used to add a bit of personal flair while walking the route. When opening the menu, the user is presented by a choice of nine colors and a choice of line width. The choice of color is especially important for colorblind people, who may have trouble differentiating the line itself from its surroundings.
+
+The color is changed by clicking on the colored button and applied to the Line Renderer's color value automatically. It sets both the starting and end color value to make sure the line is one color.
+
+The line width is changed by dragging the slider to the left or right. The minimal width is 0.5 so the user can't make the line invisible, as the line is an integral part of the app. When the value of the slider changes, the user can immediately see the current value of the line width. The line width is immediately changed when the slider moves.
+
+## Usage
+
+| ColorPicker | Return | Description |
+| --- | --- | --- |
+| `+ ChangeColor(ColorChange)` | `void` | Changes the LineRenderer's line color to the selected color from the ColorChange script |
+| `- GetColor(RouteColors)` | `Color` | Gets a color depending on the RouteColors' Enum Index value from the colorList List |
+
+| RouteLineWidth | Return |  Description |
+| --- | --- | --- |
+| `+ ChangeWidth` | `void` | Changes the LineRenderer's line width depending on the changed value of the widthSlider |
+
+## Source
+
+- [ColorPicker.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/UI/Canvas/RouteLineSettings/ColorPicker.cs)
+- [ColorChange.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/UI/Canvas/RouteLineSettings/ColorChange.cs)
+- [RouteColors.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/Framework/Enums/RouteColors.cs)
+- [RouteLineWidth.cs](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3b42a909ab549c872c0f2ed373f134bccfc586e1/Assets/Scripts/UI/Canvas/RouteLineSettings/RouteLineWidth.cs)
 
 # Geo location
 
