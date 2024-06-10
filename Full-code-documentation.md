@@ -27,7 +27,7 @@ This is a wiki page with the full documentation of every piece of code. Any clas
 
 To navigate to the different user interface panels, there are some animated buttons inspired by the buttons of Pokémon Go. First, click on the Amsterdam logo to see some buttons fly out. Then, press one to display a panel, such as the introduction panel.
 
------------GIF
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/5c19da96-3e85-4c64-867a-194f9d898aa6" alt="drawing" height="400"/>
 
 ## Usage
 | Methods | Return | Description |
