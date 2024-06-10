@@ -5,6 +5,9 @@ List of big features:
   * [Map issue](#map-issue)
   * [The fix](#the-fix)
 * [Save & load system](#save-and-load-system)
+  * [The problem](#the-problem)
+  * [Development issue](#development-issue)
+  * [The solution](#the-solution)
 * [UI statemachine](#ui-statemachine)
   * [What was the problem?](#what-was-the-problem)
   * [How does it work?](#how-does-it-work)
@@ -37,7 +40,7 @@ Below are two images that highlight the differences between our system and the m
   <img src="https://cdn.britannica.com/37/245037-050-79129D52/world-map-continents-oceans.jpg" alt="wrong map" height="300"/>
 </details>
 
-### The fix
+## The fix
 We tried multiple methods to resolve this issue. First, we attempted [various calculations for converting latitude and longitude into meters](https://github.com/Team-Swamp/CaptureGraafsmeer/pull/58) without accounting for the Earth's curvature. This didn't work because flattening a sphere is impossible. Next, we considered scaling the positions by placing the coordinates as usual and then adjusting them with a scaling factor to fit the map visually. However, this approach failed because everything became incorrect when the player moved between points.
 
 Ultimately, we fixed the issue by manually placing every object and importing some crosswalks, then redrawing the map. This ensures that the points, the route, and the player are always accurately represented on the map.
@@ -57,13 +60,13 @@ Ultimately, we fixed the issue by manually placing every object and importing so
 
 The game makes use of a visual route to guide the user along the path that the app takes them on. The line stretches out from the user's current location to the next 'waypoint'. The waypoints are in a list that decides in which order they are. When the user reaches said waypoint, the waypoint gets removed and the line adapts to guide the user to the next waypoint. This repeats itself until the user is at the end of the route.
 
-## The Problem
+## The problem
 If for any reason the app would crash, restart, or stop working in any way, and the user would have to launch the app again, the route would be reset. To counteract this from happening, the only thing to do was implement a save and load system.
 
 ## Development issue
 During the designing of the save and load system, there were multiple ways to store and read the data that needed to be saved in order to make sure the user's walking progress would not be reset accidentally. The initial idea was to take the list of waypoints and save that list to JSON, then update that list when the player would reach the next waypoint. This however proved to be too difficult and time consuming to properly implement into the app.
 
-## The Solution
+## The solution
 The solution to this problem would be to implement a number. This number goes up every time the user reaches a waypoint. When the user reaches a waypoint it will also save that number as data in the PlayerPrefs. If the user would have to restart their app, the app would look at the number of waypoints reached, and consequently remove that many waypoints from the appropriate list. This also made it so the data wouldn't have to be translated every time it would be saved or loaded.
 
 
