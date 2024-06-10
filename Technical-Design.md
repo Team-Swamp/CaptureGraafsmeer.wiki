@@ -60,7 +60,7 @@ The game makes use of a visual route to guide the user along the path that the a
 ## The Problem
 If for any reason the app would crash, restart, or stop working in any way, and the user would have to launch the app again, the route would be reset. To counteract this from happening, the only thing to do was implement a save and load system.
 
-## The Mid-Problem
+## Development issue
 During the designing of the save and load system, there were multiple ways to store and read the data that needed to be saved in order to make sure the user's walking progress would not be reset accidentally. The initial idea was to take the list of waypoints and save that list to JSON, then update that list when the player would reach the next waypoint. This however proved to be too difficult and time consuming to properly implement into the app.
 
 ## The Solution
