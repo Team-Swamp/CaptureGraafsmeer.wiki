@@ -175,7 +175,7 @@ This is a static class that improve the usage of enum with custom attributes.
 
 After taking a photo, the main button and photobook button will start flashing to draw attention and guide users to view the photo. This ensures users easily locate the photo for viewing.
 
------------GIF
+<img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/85242fa4-e4a6-4276-897d-0ada0a05591c" alt="drawing" height="400"/>
 
 ## Usage
 | Methods | Return | Description |
