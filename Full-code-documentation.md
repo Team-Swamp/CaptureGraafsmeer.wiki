@@ -316,9 +316,9 @@ If u wish to take a closer look at the scripts:
 
 A seamless photo taking system, with a simple to understand zoom functionality. This will be used for the interactable points of intress. These photo's will be used for the photo book.
 
-| Full: | Short: |
-| ----- | ------ |
-| <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/b9291b75-6b55-4288-aefa-0b47de343340" alt="Full GIF" height="500"/> | <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/914f5645-7581-4af9-8b77-7fe256b7c253" alt="Short GIF" height="500"/> |
+| Full: | Short: | Zoom: |
+| ----- | ------ | ------ |
+| <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/b9291b75-6b55-4288-aefa-0b47de343340" alt="Full GIF" height="500"/> | <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/914f5645-7581-4af9-8b77-7fe256b7c253" alt="Short GIF" height="500"/> | <img src="https://github.com/Team-Swamp/CaptureGraafsmeer/assets/70578065/7d7a183e-c8d5-4124-b0e1-5146d884857a" alt="Zoom GIF" height="500"/> |
 
 > Written by Bas
 
