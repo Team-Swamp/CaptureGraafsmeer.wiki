@@ -507,6 +507,8 @@ Also take a look at [photo taking](#photo-taking), here you can see how photos a
 # Save system
 This is a simple save system to track your progress along the route. It allows you to close the game and resume later, even if you need to use your phone for something else.
 
+It also saves the setting from the [Route color](#route-color).
+
 ## Source
 The [Saver](https://github.com/Team-Swamp/CaptureGraafsmeer/blob/3.2/Assets/Scripts/Framework/SaveLoadSystem/Saver.cs) script.
 
